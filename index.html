@@ -227,6 +227,181 @@ code{font-family:monospace;background:rgba(201,162,39,.15);padding:.1em .35em;bo
   html[data-t=d] .mb{background:rgba(16,31,54,.97)}
 }
 @supports not (backdrop-filter:blur(4px)){.hd,.mb{backdrop-filter:none}}
+
+/* ================= LAYER v3 — ظاهر مدرن و پویا ================= */
+:root{--r2:20px;--r3:26px;--glow:0 18px 50px -28px rgba(201,162,39,.85);
+ --grad-gold:linear-gradient(135deg,#f2d985,#c9a227 60%,#a9861a);
+ --grad-navy:linear-gradient(150deg,#0b1b33,#17395f 62%,#1f4a78);
+ --grad-soft:linear-gradient(135deg,rgba(201,162,39,.14),rgba(27,58,102,.08));
+ --ring:0 0 0 1px rgba(201,162,39,.35) inset}
+html{scroll-padding-top:96px}
+body{background-image:radial-gradient(60% 50% at 85% -5%,rgba(201,162,39,.16),transparent 70%),
+ radial-gradient(45% 40% at 5% 8%,rgba(27,58,102,.14),transparent 70%)}
+html[data-t=d] body{background-image:radial-gradient(60% 50% at 85% -5%,rgba(201,162,39,.14),transparent 70%),
+ radial-gradient(45% 40% at 5% 8%,rgba(56,120,200,.16),transparent 70%)}
+
+/* هدر شیشه‌ای مدرن */
+.hd{box-shadow:0 10px 30px -26px rgba(11,27,51,.9)}
+.br .md{box-shadow:var(--glow)}
+.bt strong{letter-spacing:.2px}
+.nv a{position:relative;transition:.2s}
+.nv a:after{content:"";position:absolute;inset-inline:10px;bottom:4px;height:2px;border-radius:2px;
+ background:var(--grad-gold);transform:scaleX(0);transform-origin:center;transition:transform .22s}
+.nv a:hover:after{transform:scaleX(1)}
+.ic,.bg{transition:.2s;box-shadow:0 8px 22px -18px rgba(11,27,51,.9)}
+.ic:hover,.bg:hover{transform:translateY(-2px);border-color:var(--g)}
+.btn{position:relative;overflow:hidden;transition:transform .18s,box-shadow .18s}
+.bgo:before{content:"";position:absolute;top:0;bottom:0;width:45%;inset-inline-start:-60%;
+ background:linear-gradient(90deg,transparent,rgba(255,255,255,.55),transparent);transform:skewX(-18deg)}
+.bgo:hover:before{animation:shine .8s ease}
+@keyframes shine{to{inset-inline-start:120%}}
+.bgo:hover{box-shadow:0 16px 34px -18px rgba(201,162,39,.95)}
+
+/* کارت‌ها */
+.cd{border-radius:var(--r2);transition:transform .22s,border-color .22s,box-shadow .22s}
+.sv:hover{box-shadow:var(--glow);transform:translateY(-4px)}
+.si{transition:.25s}
+.sv:hover .si{transform:rotate(-6deg) scale(1.08)}
+.h2 h2:before{width:6px;border-radius:6px}
+.h2 h2{letter-spacing:.2px}
+
+/* نوار اعتماد */
+.trust{margin:6px 0 0}
+.trust .trw{display:grid;grid-template-columns:repeat(4,1fr);gap:.7rem}
+.tr{background:var(--c);border:1px solid var(--l);border-radius:16px;padding:.9rem .8rem;
+ display:flex;align-items:center;gap:.6rem;box-shadow:var(--s);transition:.22s}
+.tr:hover{transform:translateY(-3px);border-color:rgba(201,162,39,.5)}
+.tr i{font-style:normal;font-size:1.15rem;width:38px;height:38px;border-radius:12px;display:grid;
+ place-items:center;background:var(--grad-soft);border:1px solid var(--l);flex:0 0 auto}
+.tr b{display:block;font-size:.86rem;line-height:1.5}
+.tr span{display:block;font-size:.72rem;color:var(--m);line-height:1.4}
+
+/* اخبار */
+.news{position:relative}
+.nw-head{display:flex;align-items:flex-end;justify-content:space-between;gap:1rem;flex-wrap:wrap;margin-bottom:.9rem}
+.nw-live{display:inline-flex;align-items:center;gap:.4rem;font-size:.74rem;font-weight:800;
+ color:#0b7a4b;background:rgba(20,160,100,.12);border:1px solid rgba(20,160,100,.35);
+ padding:.28rem .7rem;border-radius:999px}
+.nw-live i{width:8px;height:8px;border-radius:50%;background:#17a673;box-shadow:0 0 0 4px rgba(23,166,115,.18);animation:pulse 1.8s infinite}
+@keyframes pulse{50%{box-shadow:0 0 0 8px rgba(23,166,115,0)}}
+.nw-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem}
+.nw-card{background:var(--c);border:1px solid var(--l);border-radius:var(--r2);padding:1rem;
+ display:flex;flex-direction:column;gap:.45rem;box-shadow:var(--s);transition:.22s;min-height:150px}
+.nw-card:hover{transform:translateY(-4px);border-color:rgba(201,162,39,.55);box-shadow:var(--glow)}
+.nw-meta{display:flex;align-items:center;justify-content:space-between;gap:.5rem;font-size:.7rem;color:var(--m)}
+.nw-src{background:var(--grad-soft);border:1px solid var(--l);border-radius:999px;padding:.16rem .55rem;font-weight:700}
+.nw-card h3{font-size:.92rem;line-height:1.85;font-weight:800}
+.nw-card p{font-size:.8rem;color:var(--m);line-height:1.9;margin:0}
+.nw-card .go{margin-top:auto;font-size:.78rem;font-weight:800;color:var(--g);display:inline-flex;gap:.3rem}
+.nw-card .go:hover{text-decoration:underline}
+.nw-skel{background:var(--c);border:1px dashed var(--l);border-radius:var(--r2);height:120px;animation:sk 1.4s infinite}
+@keyframes sk{50%{opacity:.55}}
+.nw-empty{grid-column:1/-1;background:var(--c);border:1px dashed var(--l);border-radius:14px;
+ padding:1rem;font-size:.85rem;color:var(--m);text-align:center}
+
+/* تب‌های آموزشی */
+.tabs{margin-top:.4rem}
+.tabbar{display:flex;gap:.4rem;overflow-x:auto;padding-bottom:.35rem;scrollbar-width:thin}
+.tabbar button{white-space:nowrap;font-size:.82rem;font-weight:800;padding:.6rem 1rem;border-radius:999px;
+ border:1px solid var(--l);background:var(--c);color:var(--m);transition:.2s}
+.tabbar button:hover{border-color:var(--g);color:var(--i)}
+.tabbar button[aria-selected="true"]{background:var(--grad-gold);color:#1a1405;border-color:transparent;
+ box-shadow:0 12px 26px -18px rgba(201,162,39,.95)}
+.tabbody{margin-top:.8rem}
+.tabpane{display:none;animation:fadeUp .35s ease}
+.tabpane.on{display:block}
+@keyframes fadeUp{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.tabpane .grid2{display:grid;grid-template-columns:1.15fr .85fr;gap:.8rem}
+.tp-card{background:var(--c);border:1px solid var(--l);border-radius:var(--r2);padding:1rem;box-shadow:var(--s)}
+.tp-card h4{font-size:.9rem;margin-bottom:.5rem;display:flex;align-items:center;gap:.4rem}
+.tp-card h4:before{content:"";width:8px;height:8px;border-radius:50%;background:var(--grad-gold)}
+.tp-card ul{margin:0;padding-inline-start:1.05rem;font-size:.83rem;color:var(--m);line-height:2.05}
+.tp-card b{color:var(--i)}
+.pill-row{display:flex;flex-wrap:wrap;gap:.35rem;margin-top:.6rem}
+.pill{font-size:.72rem;font-weight:700;padding:.25rem .6rem;border-radius:999px;background:var(--grad-soft);
+ border:1px solid var(--l);color:var(--m)}
+.warn{margin-top:.7rem;font-size:.8rem;line-height:2;border-radius:12px;padding:.7rem .85rem;
+ background:rgba(201,162,39,.12);border:1px solid rgba(201,162,39,.42)}
+
+/* چک‌لیست تعاملی */
+.chk{display:grid;gap:.4rem;margin-top:.6rem}
+.chk button{display:flex;align-items:center;gap:.55rem;text-align:start;width:100%;font-size:.83rem;
+ padding:.55rem .7rem;border-radius:11px;border:1px solid var(--l);background:var(--c);color:var(--m);transition:.18s}
+.chk button:hover{border-color:var(--g)}
+.chk button i{width:18px;height:18px;border-radius:6px;border:1.6px solid var(--l);display:grid;
+ place-items:center;font-style:normal;font-size:.7rem;color:transparent;transition:.18s;flex:0 0 auto}
+.chk button[aria-pressed="true"]{border-color:rgba(20,160,100,.5);background:rgba(20,160,100,.08);color:var(--i)}
+.chk button[aria-pressed="true"] i{background:#17a673;border-color:#17a673;color:#fff}
+
+/* بخش مرجع رسمی */
+.official{position:relative;overflow:hidden}
+.official .ofw{display:grid;grid-template-columns:1fr 1fr;gap:.9rem}
+.of-card{background:var(--c);border:1px solid var(--l);border-radius:var(--r2);padding:1.05rem;box-shadow:var(--s)}
+.of-card h4{font-size:.92rem;margin-bottom:.45rem}
+.of-card p{font-size:.83rem;color:var(--m);line-height:2;margin:0}
+.of-badge{display:inline-flex;align-items:center;gap:.4rem;font-size:.74rem;font-weight:800;
+ background:rgba(20,160,100,.12);border:1px solid rgba(20,160,100,.4);color:#0b7a4b;
+ padding:.3rem .7rem;border-radius:999px;margin-bottom:.6rem}
+html[data-t=d] .of-badge{color:#4fe0a5}
+.of-warn{margin-top:.9rem;border-radius:14px;padding:.9rem 1rem;font-size:.83rem;line-height:2.05;
+ background:linear-gradient(135deg,rgba(201,162,39,.16),rgba(201,162,39,.05));
+ border:1px solid rgba(201,162,39,.45)}
+.of-warn b{color:var(--i)}
+
+/* نوار خدمات غیرحضوری */
+.appband{margin-top:1rem;border-radius:var(--r3);padding:1.3rem 1.4rem;color:#fff;
+ background:var(--grad-navy);box-shadow:0 24px 60px -34px rgba(11,27,51,.9);position:relative;overflow:hidden}
+.appband:after{content:"";position:absolute;inset-inline-end:-60px;top:-70px;width:240px;height:240px;
+ border:2px solid rgba(201,162,39,.35);border-radius:50%}
+.appband h3{font-size:1rem;margin:0 0 .3rem}
+.appband p{margin:0;font-size:.83rem;opacity:.9;line-height:2}
+.appband .ap-row{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:.8rem}
+.appband .ap-row a{font-size:.78rem;font-weight:800;color:#0b1b33;background:var(--grad-gold);
+ padding:.5rem .9rem;border-radius:999px}
+.appband .ap-row a.ghost{background:rgba(255,255,255,.1);color:#fff;border:1px solid rgba(255,255,255,.35)}
+
+/* FAQ جست‌وجو و کارت‌ها */
+.fq-top{display:flex;gap:.5rem;flex-wrap:wrap;align-items:center;margin-bottom:.7rem}
+.fq-top input{flex:1;min-width:200px;padding:.55rem .8rem;border-radius:11px;border:1px solid var(--l);
+ background:var(--c);color:var(--i);font:inherit;font-size:.88rem}
+.fq-top input:focus{outline:none;border-color:var(--g)}
+.ac details{transition:.2s}
+.ac details:hover{border-color:rgba(201,162,39,.45)}
+.ac details[open]{border-color:rgba(201,162,39,.6);box-shadow:0 12px 30px -24px rgba(201,162,39,.9)}
+
+/* انیمیشن ورود */
+.rv{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s cubic-bezier(.2,.7,.2,1)}
+.rv.in{opacity:1;transform:none}
+
+/* مودال مدرن‌تر */
+.mc{border-radius:24px}
+.mc h3{display:flex;align-items:center;gap:.5rem}
+
+/* موبایل */
+@media(max-width:980px){
+ .trust .trw{grid-template-columns:repeat(2,1fr)}
+ .nw-grid{grid-template-columns:repeat(2,1fr)}
+ .tabpane .grid2{grid-template-columns:1fr}
+ .official .ofw{grid-template-columns:1fr}
+}
+@media(max-width:740px){
+ .trust .trw{grid-template-columns:1fr}
+ .nw-grid{grid-template-columns:1fr}
+ .appband{padding:1.1rem}
+ .fq-top{flex-direction:column;align-items:stretch}
+}
+@media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}
+ .bgo:hover:before{animation:none}.nw-live i{animation:none}}
+/* پشتیبان مرورگرهای قدیمی برای لایهٔ جدید */
+@supports not (background:color-mix(in srgb,#fff 50%,#000)){
+ .tr,.nw-card,.tp-card,.of-card{background:var(--c)}
+ .nw-src,.pill{background:#f0ebdd}html[data-t=d] .nw-src,html[data-t=d] .pill{background:#16253c}
+}
+/* دارک */
+html[data-t=d] .nw-live{background:rgba(20,160,100,.16)}
+html[data-t=d] .appband{background:linear-gradient(150deg,#0a1626,#123152 62%,#183f63)}
+html[data-t=d] .btn.bgh:hover{background:rgba(201,162,39,.16)}
+
 </style>
 </head>
 <body>
@@ -235,7 +410,7 @@ code{font-family:monospace;background:rgba(201,162,39,.15);padding:.1em .35em;bo
 
 <header class="hd"><div class="w hi">
 <a class="br" href="#top"><span class="md"><b>۱۹۳</b></span><span class="bt"><strong>کارگزاری بیمهٔ تأمین اجتماعی</strong><small>تنکابن · کد رسمی ۱۹۳</small></span></a>
-<nav class="nv" id="nv"><a href="#sv">خدمات</a><a href="#pr">حق بیمه</a><a href="#rt">بازنشستگی</a><a href="#em">کارفرمایان</a><a href="#sl">جدول حقوق</a><a href="#fq">سوالات</a><a href="#ct">تماس</a></nav>
+<nav class="nv" id="nv"><a href="#sv">خدمات</a><a href="#gd">راهنما</a><a href="#pr">حق بیمه</a><a href="#rt">بازنشستگی</a><a href="#em">کارفرمایان</a><a href="#sl">جدول حقوق</a><a href="#nw">اخبار</a><a href="#fq">سوالات</a><a href="#ct">تماس</a></nav>
 <div class="ha"><button class="ic" id="bF" aria-label="بزرگ‌کردن متن">Aa</button><button class="ic" id="bS" aria-label="خواندن با صدا">🔊</button><button class="ic" id="bT" aria-label="حالت شب">🌙</button><a class="btn bgo bs" href="tel:+981154224577">📞 تماس</a><button class="bg" id="bM" aria-label="منو" aria-expanded="false" aria-controls="nv">☰</button></div>
 </div></header>
 
@@ -253,6 +428,16 @@ code{font-family:monospace;background:rgba(201,162,39,.15);padding:.1em .35em;bo
 </div></section>
 
 <section class="w sb"><label class="sr"><span>🔎</span><input type="search" id="q" placeholder="جست‌وجو: بازنشستگی، مشاغل آزاد، لیست کارگاه، جدول حقوق…" aria-label="جست‌وجو"></label><p class="sh" id="qh" role="status" aria-live="polite"></p></section>
+
+<section class="w trust" aria-label="مزیت‌های کارگزاری رسمی">
+<div class="trw">
+ <div class="tr rv"><i>🏛️</i><div><b>کارگزاری رسمی و مجاز</b><span>کد رسمی ۱۹۳ — نمایندگی سازمان تأمین اجتماعی</span></div></div>
+ <div class="tr rv"><i>📍</i><div><b>تنها مرجع رسمی در تنکابن</b><span>خدمات بیمه‌ای با اعتبار قانونی و رسید رسمی</span></div></div>
+ <div class="tr rv"><i>⚡</i><div><b>کوتاه‌ترین مسیر اداری</b><span>ثبت، پیگیری و رفع نقص پرونده در یک مراجعه</span></div></div>
+ <div class="tr rv"><i>🤝</i><div><b>مشاورهٔ تخصصی رایگان</b><span>راهنمایی بیمه‌شده و کارفرما پیش از اقدام</span></div></div>
+</div>
+</section>
+
 
 <section class="w sec" id="sv">
 <div class="h2"><h2>خدمات کارگزاری</h2><p>هر آنچه یک بیمه‌شده یا کارفرما لازم دارد — با توضیح کوتاه و روشن.</p></div>
@@ -318,6 +503,28 @@ code{font-family:monospace;background:rgba(201,162,39,.15);padding:.1em .35em;bo
 </div>
 </section>
 
+
+<section class="w sec news" id="nw" aria-labelledby="nw-title">
+<div class="nw-head">
+  <div class="h2" style="margin:0">
+    <h2 id="nw-title">خبر و بخشنامه‌های تازهٔ تأمین اجتماعی</h2>
+    <p>فقط اخبار خدماتی، قانونی و بیمه‌ای — به‌روزرسانی خودکار از خبرگزاری‌ها. برای جزئیات روی هر خبر بزنید.</p>
+  </div>
+  <span class="nw-live" id="nwLive"><i></i>در حال بارگذاری…</span>
+</div>
+<div class="nw-grid" id="nwGrid">
+  <div class="nw-skel"></div><div class="nw-skel"></div><div class="nw-skel"></div>
+</div>
+<p class="nt" id="nwNote" hidden>اگر اخبار نمایش داده نشد، وابستگی به شبکه یا مسدودسازی موقت است؛ از لینک‌های منبع استفاده کنید.</p>
+</section>
+
+
+<section class="w sec" id="gd" aria-labelledby="gd-title">
+<div class="h2"><h2 id="gd-title">راهنمای کامل بیمه — آموزش قدم‌به‌قدم</h2>
+<p>هر گروه یکی از پرتکرارترین پرونده‌های کارگزاری است: شرایط، مدارک و نکته‌های حیاتی برای اینکه پروندهٔ شما در کمترین زمان نهایی شود.</p></div>
+<div class="rv"><div class="tabs"><div class="tabbar" role="tablist" aria-label="راهنمای آموزشی بیمه"><button type="button" role="tab" id="tb0" aria-controls="tp0" aria-selected="true">بیمهٔ اجباری و لیست کارگاه</button><button type="button" role="tab" id="tb1" aria-controls="tp1" aria-selected="false">بیمهٔ مشاغل آزاد و اختیاری</button><button type="button" role="tab" id="tb2" aria-controls="tp2" aria-selected="false">بازنشستگی و سابقهٔ بیمه‌ای</button><button type="button" role="tab" id="tb3" aria-controls="tp3" aria-selected="false">ازکارافتادگی، غرامت و بازماندگان</button><button type="button" role="tab" id="tb4" aria-controls="tp4" aria-selected="false">بیمهٔ بیکاری و مقرری</button><button type="button" role="tab" id="tb5" aria-controls="tp5" aria-selected="false">کارفرما، کارگاه و تسویه‌حساب</button></div><div class="tabbody"><div class="tabpane on" id="tp0" role="tabpanel" aria-labelledby="tb0"><div class="grid2"><div class="tp-card"><h4>شرایط و الزامات</h4><ul><li>هر رابطهٔ کارگری (حتی یک روز کار) الزاماً باید بیمه شود و <b>مسئولیت اصلی ثبت، کارفرما</b>ست.</li><li>نرخ کل حق بیمه <b>۳۰٪</b>: ۷٪ سهم بیمه‌شده، ۲۰٪ سهم کارفرما، ۳٪ سهم دولت.</li><li>مهلت ارسال لیست و پرداخت حق بیمه: <b>تا پایان ماه بعد</b> از ماه کارکرد.</li><li>حق بیمهٔ کارکنان باید از حقوق کسر و همراه سهم کارفرما واریز شود؛ کسرنشدن سهم کارگر، تعهد کارفرما را از بین نمی‌برد.</li></ul></div><div class="tp-card"><h4>مدارک لازم (چک‌لیست)</h4><div class="chk"><button type="button" aria-pressed="false"><i>✓</i><span>بیمه‌نامهٔ انفرادی</span></button><button type="button" aria-pressed="false"><i>✓</i><span>شناسنامه و کارت ملی</span></button><button type="button" aria-pressed="false"><i>✓</i><span>فهرست بیمه‌شدگان</span></button><button type="button" aria-pressed="false"><i>✓</i><span>قرارداد کار یا مستندات اشتغال</span></button></div><div class="warn">تأخیر در ارسال لیست و پرداخت، مشمول جریمهٔ دیرکرد است و می‌تواند مانع بازنشستگی و دریافت تعهدات شود.</div></div></div></div><div class="tabpane" id="tp1" role="tabpanel" aria-labelledby="tb1"><div class="grid2"><div class="tp-card"><h4>چه کسانی و چگونه</h4><ul><li>کسانی که رابطهٔ کارگری ندارند (کسبه، اصناف، مشاغل خانگی، صاحبان حرف) می‌توانند بیمهٔ مشاغل آزاد بگیرند.</li><li>سه سطح پوشش معمول: بازنشستگی · بازنشستگی + ازکارافتادگی · پوشش کامل (شامل درمان).</li><li>پرداخت ماهانه است و <b>توقف پرداخت، توقف سابقه</b> محسوب می‌شود.</li><li>بیمهٔ اختیاری برای حفظ و ادامهٔ سابقهٔ قبلی (پس از قطع رابطهٔ کارگری) استفاده می‌شود.</li></ul></div><div class="tp-card"><h4>مدارک لازم (چک‌لیست)</h4><div class="chk"><button type="button" aria-pressed="false"><i>✓</i><span>شناسنامه و کارت ملی</span></button><button type="button" aria-pressed="false"><i>✓</i><span>پروانهٔ کسب یا مستند شغل</span></button><button type="button" aria-pressed="false"><i>✓</i><span>سوابق بیمه‌ای قبلی</span></button><button type="button" aria-pressed="false"><i>✓</i><span>شمارهٔ حساب بانکی</span></button></div><div class="warn">نرخ دقیق بر اساس تعرفهٔ سال و سطح انتخابی محاسبه می‌شود؛ برای تعیین سطح مناسب با کارگزاری مشورت کنید.</div></div></div></div><div class="tabpane" id="tp2" role="tabpanel" aria-labelledby="tb2"><div class="grid2"><div class="tp-card"><h4>شرایط عمومی</h4><ul><li>مردان: <b>۶۰ سال با ۳۰ سال سابقه</b> یا <b>۶۵ سال با ۱۰ سال سابقه</b>.</li><li>زنان: <b>۵۵ سال با ۲۰ سال سابقه</b>.</li><li>مشاغل سخت و زیان‌آور و مواد قانون حفاظت، شرایط ویژه دارند (بررسی پرونده لازم است).</li><li>سابقهٔ <b>غیرپرداخت</b> و لیست‌های ارسال‌نشده، از سابقهٔ فرد کسر می‌شود؛ پیگیری زودهنگام حیاتی است.</li></ul></div><div class="tp-card"><h4>مدارک لازم (چک‌لیست)</h4><div class="chk"><button type="button" aria-pressed="false"><i>✓</i><span>شناسنامه و کارت ملی</span></button><button type="button" aria-pressed="false"><i>✓</i><span>سوابق بیمه‌ای</span></button><button type="button" aria-pressed="false"><i>✓</i><span>مدارک سابقهٔ کار</span></button><button type="button" aria-pressed="false"><i>✓</i><span>فرم‌های تقاضای بازنشستگی</span></button></div><div class="warn">پیش از پایان خدمت، سابقهٔ خود را با کد ملی استعلام کنید تا مغایرت‌ها پیش از تشکیل پرونده شناسایی شود.</div></div></div></div><div class="tabpane" id="tp3" role="tabpanel" aria-labelledby="tb3"><div class="grid2"><div class="tp-card"><h4>تعهدات سازمان</h4><ul><li>در فرآیند ازکارافتادگی، سابقهٔ کل و شرایط آخرین بیمه‌شدگی مؤثر است؛ تشخیص نهایی با کمیسیون پزشکی سازمان است.</li><li>غرامت دستمزد در دورهٔ بیماری/حادثه در شرایط مقرر پرداخت می‌شود.</li><li>مستمری بازماندگان برای همسر و فرزندانِ واجد شرایط برقرار می‌شود.</li><li>نقص در لیست یا پرداخت، موجب تأخیر در برقراری تعهدات می‌شود.</li></ul></div><div class="tp-card"><h4>مدارک لازم (چک‌لیست)</h4><div class="chk"><button type="button" aria-pressed="false"><i>✓</i><span>مدارک پزشکی</span></button><button type="button" aria-pressed="false"><i>✓</i><span>سوابق بیمه‌ای</span></button><button type="button" aria-pressed="false"><i>✓</i><span>استشهادیه محلی/شهود</span></button><button type="button" aria-pressed="false"><i>✓</i><span>مدارک هویتی و فوت</span></button></div><div class="warn">پروندهٔ ازکارافتادگی زمان‌بر است؛ پیش از اقدام، مدارک پزشکی و سابقه را کامل کنید تا رفت‌وبرگشت اداری کاهش یابد.</div></div></div></div><div class="tabpane" id="tp4" role="tabpanel" aria-labelledby="tb4"><div class="grid2"><div class="tp-card"><h4>شرط اصلی</h4><ul><li>داشتن حداقل <b>۳۶ ماه سابقه</b> پرداخت حق بیمهٔ بیکاری و <b>۶ ماه سابقه در آخرین ۶ ماه</b> پیش از بیکاری.</li><li>بیکاری بدون عذر موجه (استعفا) معمولاً مشمول مقرری نیست.</li><li>مقرری بیکاری بر اساس سابقه و افراد تحت تکفل تعیین می‌شود.</li><li>در دورهٔ مقرری، سهم بیمه‌شده از سوی سازمان انجام می‌شود.</li></ul></div><div class="tp-card"><h4>مدارک لازم (چک‌لیست)</h4><div class="chk"><button type="button" aria-pressed="false"><i>✓</i><span>شناسنامه و کارت ملی</span></button><button type="button" aria-pressed="false"><i>✓</i><span>سابقهٔ بیمه‌ای</span></button><button type="button" aria-pressed="false"><i>✓</i><span>مدارک قطع رابطهٔ کار</span></button><button type="button" aria-pressed="false"><i>✓</i><span>شمارهٔ حساب بانکی</span></button></div><div class="warn">برای احراز بیکاری، ثبت در سامانه و مستندات قطع کار ضروری است؛ تأخیر می‌تواند موجب توقف مقرری شود.</div></div></div></div><div class="tabpane" id="tp5" role="tabpanel" aria-labelledby="tb5"><div class="grid2"><div class="tp-card"><h4>مسیر کارفرما</h4><ul><li>تشکیل پروندهٔ کارگاه → ثبت کارکنان → ارسال لیست ماهانه → پرداخت حق بیمه → نگهداری سوابق.</li><li>لیست اصلاحی، بازرسی و تسویه‌حساب با مستندات حاضر انجام می‌شود.</li><li>حساب معوقه و جرایم دیرکرد قابل تقسیط یا بخشودگی در طرح‌های قانونی است (مشروط).</li><li>کارگاه‌های ساختمانی بر اساس متراژ و نوع سازه محاسبه می‌شوند.</li></ul></div><div class="tp-card"><h4>مدارک لازم (چک‌لیست)</h4><div class="chk"><button type="button" aria-pressed="false"><i>✓</i><span>مدارک هویتی کارفرما</span></button><button type="button" aria-pressed="false"><i>✓</i><span>مدارک محل کارگاه</span></button><button type="button" aria-pressed="false"><i>✓</i><span>فهرست کارکنان</span></button><button type="button" aria-pressed="false"><i>✓</i><span>قرارداد کار و مستندات بانکی</span></button></div><div class="warn">هر پروندهٔ کارگاه با پروندهٔ کارکنانش مرتبط است؛ یک لیست اصلاح‌نشده می‌تواند تعهدات همهٔ کارکنان را در مضیقه بگذارد.</div></div></div></div></div></div></div>
+</section>
+
 <section class="w sec" id="sl">
 <div class="h2"><h2>جدول حقوق و دستمزد</h2><p>مبنای محاسبهٔ حق بیمه — با انتخاب سال.</p></div>
 <div class="cd">
@@ -329,18 +536,40 @@ code{font-family:monospace;background:rgba(201,162,39,.15);padding:.1em .35em;bo
 </div>
 </section>
 
-<section class="w sec" id="fq">
-<div class="h2"><h2>سوالات متداول</h2><p>پاسخ کوتاه به پرتکرارترین پرسش‌ها.</p></div>
-<div class="ac">
-<details><summary>شرایط بازنشستگی چیست؟</summary><p>مردان ۶۰ سال با ۳۰ سال سابقه یا ۶۵ سال با ۱۰ سال؛ زنان ۵۵ سال با ۲۰ سال سابقه. تشخیص نهایی با سازمان است.</p></details>
-<details><summary>نرخ حق بیمه چند درصد است؟</summary><p>۳۰ درصد: ۷ درصد بیمه‌شده، ۲۰ درصد کارفرما، ۳ درصد دولت.</p></details>
-<details><summary>مهلت ارسال لیست و پرداخت؟</summary><p>تا پایان ماه بعد از ماه کارکرد؛ تأخیر جریمهٔ دیرکرد دارد.</p></details>
-<details><summary>بیمهٔ مشاغل آزاد چه تفاوتی دارد؟</summary><p>رابطهٔ کارگری وجود ندارد و خود فرد حق بیمه را می‌پردازد؛ سه سطح پوشش دارد.</p></details>
-<details><summary>سابقه‌ام قطع شده، چه کنم؟</summary><p>بیمهٔ اختیاری یا مشاغل آزاد را انتخاب کنید تا سابقه حفظ شود.</p></details>
-<details><summary>برای ثبت‌نام چه مدارکی لازم است؟</summary><p>شناسنامه و کارت ملی، عکس، و سوابق بیمه‌ای قبلی در صورت وجود.</p></details>
-<details><summary>نوبت‌دهی آنلاین فعال است؟</summary><p>در حال راه‌اندازی است؛ فعلاً حضوری یا تلفنی.</p></details>
+
+<section class="w sec official" id="of" aria-labelledby="of-title">
+<div class="h2"><h2 id="of-title">چرا کارگزاری رسمی؟ — تنها مرجع رسمی در شهرستان تنکابن</h2>
+<p>خدمات بیمهٔ تأمین اجتماعی فقط از طریق کارگزاری‌های دارای مجوز رسمی، اعتبار قانونی دارد.</p></div>
+<div class="ofw">
+  <div class="of-card rv">
+    <span class="of-badge">✔ کد رسمی ۱۹۳</span>
+    <h4>شناسهٔ رسمی و قابل استعلام</h4>
+    <p>این کارگزاری با کد رسمی <b>۱۹۳</b> از سوی سازمان تأمین اجتماعی مجاز است و همهٔ خدمات آن دارای رسید رسمی و قابل پیگیری در سامانه‌های سازمان است.</p>
+  </div>
+  <div class="of-card rv">
+    <span class="of-badge">✔ اعتبار قانونی</span>
+    <h4>خدمتی که سند دارد</h4>
+    <p>سابقه، لیست، پرداخت و فرم‌ها با مهر و رسید رسمی ثبت می‌شوند؛ چیزی به‌صورت شفاهی و بدون سند انجام نمی‌شود.</p>
+  </div>
+  <div class="of-card rv">
+    <span class="of-badge">✔ دسترسی به سامانه‌ها</span>
+    <h4>استعلام و پیگیری واقعی</h4>
+    <p>امکان استعلام سابقه، بررسی بدهی، پیگیری پرونده و رفع نقص، از طریق سامانه‌های رسمی سازمان و بدون واسطه انجام می‌شود.</p>
+  </div>
+  <div class="of-card rv">
+    <span class="of-badge">✔ مسئولیت پاسخ</span>
+    <h4>پاسخ‌گویی مشخص</h4>
+    <p>هر پرونده مسئول پیگیری دارد؛ مراجع می‌داند پرونده‌اش کجاست، چه مدرکی مانده و قدم بعدی چیست.</p>
+  </div>
+</div>
+<div class="of-warn">
+  <b>توجه مهم:</b> بر اساس ضوابط سازمان، انجام امور بیمه‌ای نمایندگی و ارائهٔ خدمات رسمی فقط در کارگزاری‌های دارای مجوز (مانند کارگزاری کد ۱۹۳) معتبر است. مراکزی که به‌صورت آزاد، خودگردان و بدون مجوز رسمی فعالیت می‌کنند، <b>اعتبار رسمی نداشته</b> و مدارک صادرشده از آن‌ها در پروندهٔ سازمان پذیرفته نمی‌شود. پیش از سپردن مدارک، کد رسمی و مجوز مرکز را بررسی کنید.
 </div>
 </section>
+
+<section class="w sec" id="fq">
+<div class="h2"><h2>سوالات متداول</h2><p>پاسخ کوتاه به پرتکرارترین پرسش‌ها.</p></div>
+<div class="fq-top"><input type="search" id="fqQ" placeholder="جست‌وجو در سؤال‌ها (مثلاً: بازنشستگی، لیست، بیکاری)…" aria-label="جست‌وجو در سؤال‌های متداول"></div><div class="ac" id="acList"><details><summary>شرایط بازنشستگی تأمین اجتماعی چیست؟</summary><p>مردان ۶۰ سال با ۳۰ سال سابقه یا ۶۵ سال با ۱۰ سال سابقه؛ زنان ۵۵ سال با ۲۰ سال سابقه. مشاغل سخت و زیان‌آور و مقررات خاص، شرایط ویژه دارند و تشخیص نهایی با سازمان است.</p></details><details><summary>نرخ حق بیمه چند درصد است و چه کسی پرداخت می‌کند؟</summary><p>مجموعاً ۳۰ درصد: ۷ درصد سهم بیمه‌شده (از حقوق کسر می‌شود)، ۲۰ درصد سهم کارفرما و ۳ درصد سهم دولت.</p></details><details><summary>مهلت ارسال لیست و پرداخت حق بیمه تا چه زمانی است؟</summary><p>تا پایان ماه بعد از ماه کارکرد. تأخیر موجب جریمهٔ دیرکرد و ایجاد بدهی می‌شود و می‌تواند مانع برقراری تعهدات شود.</p></details><details><summary>اگر کارفرما لیست نفرستد یا حق بیمه را پرداخت نکند، چه می‌شود؟</summary><p>بیمه‌شده باید هرچه زودتر موضوع را از طریق کارگزاری پیگیری کند؛ امکان مطالبه، بازرسی و صدور بدهی برای کارفرما وجود دارد و سابقهٔ فرد تضییع نمی‌شود.</p></details><details><summary>سابقهٔ من قطع شده است؛ چگونه آن را حفظ کنم؟</summary><p>با بیمهٔ اختیاری (ادامهٔ سابقهٔ قبلی) یا بیمهٔ مشاغل آزاد می‌توانید سابقه را حفظ و ادامه دهید. توقف طولانی، سن بازنشستگی را عقب می‌اندازد.</p></details><details><summary>برای ثبت‌نام اولیه چه مدارکی لازم است؟</summary><p>شناسنامه و کارت ملی، عکس، و سوابق بیمه‌ای قبلی در صورت وجود. برای مشاغل آزاد، مستند شغل یا پروانهٔ کسب هم لازم است.</p></details><details><summary>بیمهٔ مشاغل آزاد چه تفاوتی با بیمهٔ اجباری دارد؟</summary><p>در بیمهٔ اجباری رابطهٔ کارگری و کارفرما وجود دارد، اما در مشاغل آزاد خود فرد بیمه‌شده و پرداخت‌کننده است و سه سطح پوشش انتخاب می‌کند.</p></details><details><summary>اگر در محل کار حادثه یا بیماری رخ دهد چه می‌شود؟</summary><p>در چارچوب مقررات، غرامت دستمزد ایام بیماری و در صورت ازکارافتادگی، مستمری مربوط برقرار می‌شود؛ مستندسازی و ثبت سریع حادثه اهمیت زیادی دارد.</p></details><details><summary>مقرری بیکاری چه شرایطی دارد؟</summary><p>حداقل ۳۶ ماه سابقهٔ پرداخت حق بیمهٔ بیکاری و ۶ ماه سابقهٔ پرداخت در آخرین ۶ ماه پیش از بیکاری. استعفا و قطع رابطهٔ ارادی معمولاً مشمول مقرری نیست.</p></details><details><summary>بیمهٔ اتباع خارجی چگونه است؟</summary><p>اتباع خارجی دارای مجوز کار، با مدارک هویتی و مجوز اقامت/کار و مستندات کارفرما می‌توانند بیمه شوند؛ جزئیات به نوع مجوز و مقررات جاری بستگی دارد.</p></details><details><summary>کارگران ساختمانی چگونه بیمه می‌شوند؟</summary><p>بر اساس ضوابط، سهمیهٔ پروانهٔ ساخت، نوع سازه و متراژ مبنای محاسبه است و در سامانهٔ مربوط ثبت می‌شود.</p></details><details><summary>بیمهٔ تکمیلی درمان چه کاربردی دارد؟</summary><p>درمان پایه را تکمیل می‌کند و بخشی از هزینه‌های درمانی خارج از تعهدات پایه را پوشش می‌دهد. ثبت‌نام و شرایط آن هر دوره با اطلاعیهٔ رسمی اعلام می‌شود.</p></details><details><summary>چطور سابقه و پرداختی‌ام را استعلام کنم؟</summary><p>با کد ملی و از طریق سامانه‌های رسمی و خدمات غیرحضوری سازمان یا با مراجعه به کارگزاری. اطلاعات سایت جنبهٔ راهنما دارد و سند رسمی، خروجی سامانه است.</p></details><details><summary>چرا رسید و مهر رسمی مهم است؟</summary><p>تنها مدارک دارای رسید رسمی در پروندهٔ سازمان قابل استناد است؛ دریافت هر خدمت بیمه‌ای بدون رسید، ریسک باطل‌شدن سابقه و پرداخت است.</p></details><details><summary>برای تسویه‌حساب کارگاه چه باید کرد؟</summary><p>حضور در کارگزاری با مدارک کارگاه و لیست‌ها؛ بدهی محاسبه و امکان تقسیط/بخشودگی در چارچوب طرح‌های قانونی بررسی می‌شود.</p></details><details><summary>آیا خدمات سایت با هزینه است؟</summary><p>راهنمای سایت و مشاورهٔ اولیه رایگان است؛ هزینهٔ خدمات رسمی طبق تعرفهٔ مصوب سازمان دریافت می‌شود.</p></details><details><summary>وضعیت این سایت با اطلاعات رسمی سازمان چه تفاوتی دارد؟</summary><p>محتوای سایت راهنما و آموزشی است و جایگزین پاسخ رسمی سازمان نیست؛ ملاک نهایی، بخشنامه‌ها و سامانه‌های رسمی تأمین اجتماعی است.</p></details><details><summary>اگر مدعی خلاف واقع دربارهٔ سابقهٔ من در فضای مجازی مطرح شد چه کنم؟</summary><p>فقط از طریق کارگزاری رسمی و سامانه‌های سازمان پیگیری کنید؛ استناد به اطلاعات بی‌سند می‌تواند شما را به مسیر اشتباه ببرد.</p></details></div><p class="nt" id="fqEmpty" hidden>سؤالی با این عبارت پیدا نشد؛ می‌توانید این عبارت را برای مشاوره به کارگزاری بگویید.</p></section>
 
 <section class="w sec">
 <div class="h2"><h2>به‌زودی</h2><p>قابلیت‌هایی که در حال آماده‌سازی است.</p></div>
@@ -359,6 +588,19 @@ code{font-family:monospace;background:rgba(201,162,39,.15);padding:.1em .35em;bo
 <div class="gr g2">
 <div class="cd"><h3>آدرس دفتر</h3><p class="ad">تنکابن، میدان هفت تیر، خیابان فردوسی غربی، نبش کوچه گل شقایق</p><h3 class="mt">ساعات کاری</h3><ul class="tk"><li>شنبه تا چهارشنبه: ۷:۳۰ تا ۱۴:۱۵</li><li>پنجشنبه: ۷:۳۰ تا ۱۳:۱۵</li><li>جمعه: تعطیل</li></ul></div>
 <div class="cd"><h3>مسیریابی</h3><div class="mp"><a id="ln" href="https://neshan.org" target="_blank" rel="noopener">🗺️ نشان</a><a id="lb" href="https://balad.ir" target="_blank" rel="noopener">🧭 بلد</a><a id="ld2" href="https://divar.ir" target="_blank" rel="noopener">🏷️ دیوار</a><a href="https://www.google.com/maps/search/?api=1&query=36.8165,50.874" target="_blank" rel="noopener">📍 گوگل مپ</a></div><p class="nt">اگر پروفایل اختصاصی دارید، آدرسش را در بخش <code>SITE</code> انتهای فایل بگذارید.</p></div>
+</div>
+</section>
+
+
+<section class="w" aria-label="خدمات غیرحضوری">
+<div class="appband rv">
+  <h3>⏱️ قبل از مراجعه، یک قدم جلوتر باشید</h3>
+  <p>با استعلام سابقه و آماده‌کردن مدارک، پروندهٔ شما در همان مراجعه نهایی می‌شود. خدمات غیرحضوری سازمان تأمین اجتماعی و مشاورهٔ تلفنی کارگزاری، مسیر شما را کوتاه می‌کند.</p>
+  <div class="ap-row">
+    <a href="tel:+981154224577">📞 تماس با کارگزاری</a>
+    <a class="ghost" href="#gd">راهنمای مدارک</a>
+    <a class="ghost" href="#sl">جدول حقوق ۱۴۰۵</a>
+  </div>
 </div>
 </section>
 
@@ -493,5 +735,119 @@ Object.keys(M).forEach(function(k){var e=document.getElementById(k);if(e)e.href=
 $("#yr").textContent=fa(py());
 })();
 </script>
+
+<script>
+/* ===== لایهٔ v3: خبر آنلاین، تب‌ها، چک‌لیست، انیمیشن ورود، فیلتر سؤال‌ها =====
+   حریم خصوصی: هیچ داده‌ای ارسال یا ذخیره نمی‌شود؛ فقط news.json همان دامنه خوانده می‌شود. */
+(function () {
+  "use strict";
+  var reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  /* ---- انیمیشن ورود ---- */
+  var rv = [].slice.call(document.querySelectorAll('.rv'));
+  if ('IntersectionObserver' in window && !reduce) {
+    var io = new IntersectionObserver(function (es) {
+      es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+    }, { rootMargin: '0px 0px -8% 0px', threshold: .08 });
+    rv.forEach(function (el, i) { el.style.transitionDelay = Math.min(i * 40, 240) + 'ms'; io.observe(el); });
+  } else { rv.forEach(function (el) { el.classList.add('in'); }); }
+
+  /* ---- تب‌های آموزشی ---- */
+  var tabs = [].slice.call(document.querySelectorAll('.tabbar button'));
+  function act(i) {
+    tabs.forEach(function (b, j) {
+      b.setAttribute('aria-selected', j === i ? 'true' : 'false');
+      var p = document.getElementById('tp' + j);
+      if (p) p.classList.toggle('on', j === i);
+    });
+  }
+  tabs.forEach(function (b, i) {
+    b.addEventListener('click', function () { act(i); });
+    b.addEventListener('keydown', function (e) {
+      if (e.key === 'ArrowLeft' || e.key === 'ArrowRight') {
+        var n = (i + (e.key === 'ArrowLeft' ? 1 : -1) + tabs.length) % tabs.length;
+        tabs[n].focus(); act(n);
+      }
+    });
+  });
+
+  /* ---- چک‌لیست مدارک ---- */
+  [].forEach.call(document.querySelectorAll('.chk button'), function (b) {
+    b.addEventListener('click', function () {
+      b.setAttribute('aria-pressed', b.getAttribute('aria-pressed') === 'true' ? 'false' : 'true');
+    });
+  });
+
+  /* ---- فیلتر سؤال‌های متداول ---- */
+  var fqQ = document.getElementById('fqQ'), acList = document.getElementById('acList'), fqEmpty = document.getElementById('fqEmpty');
+  if (fqQ && acList) {
+    var items = [].slice.call(acList.querySelectorAll('details'));
+    fqQ.addEventListener('input', function () {
+      var t = (fqQ.value || '').trim().toLowerCase(), n = 0;
+      items.forEach(function (d) {
+        var hit = !t || (d.textContent || "").toLowerCase().indexOf(t) > -1;
+        d.hidden = !hit; if (hit) n++;
+        if (!hit) d.open = false;
+      });
+      if (fqEmpty) fqEmpty.hidden = n > 0;
+    });
+  }
+
+  /* ---- خبر آنلاین ---- */
+  var grid = document.getElementById('nwGrid'), live = document.getElementById('nwLive'), note = document.getElementById('nwNote');
+  var MON = ['فروردین','اردیبهشت','خرداد','تیر','مرداد','شهریور','مهر','آبان','آذر','دی','بهمن','اسفند'];
+  function faNum(n) { return String(n).replace(/[0-9]/g, function (d) { return '۰۱۲۳۴۵۶۷۸۹'[+d]; }); }
+  function fmtDate(str) {
+    if (!str) return "";
+    var d = new Date(str);
+    if (isNaN(d.getTime())) return "";
+    try {
+      return new Intl.DateTimeFormat("fa-IR-u-ca-persian", {
+        day: "numeric", month: "long", year: "numeric", timeZone: "Asia/Tehran"
+      }).format(d);
+    } catch (e) {
+      try { return d.toLocaleDateString("fa-IR"); } catch (e2) { return ""; }
+    }
+  }
+  function card(it) {
+    var a = document.createElement('a');
+    a.className = 'nw-card rv in';
+    a.href = it.url; a.target = '_blank'; a.rel = 'noopener nofollow';
+    var meta = document.createElement('div'); meta.className = 'nw-meta';
+    var src = document.createElement('span'); src.className = 'nw-src'; src.textContent = it.source || 'خبرگزاری';
+    var dt = document.createElement('span'); dt.textContent = fmtDate(it.date || '');
+    meta.appendChild(src); meta.appendChild(dt);
+    var h = document.createElement('h3'); h.textContent = it.title || '';
+    a.appendChild(meta); a.appendChild(h);
+    if (it.summary) { var p = document.createElement('p'); p.textContent = it.summary; a.appendChild(p); }
+    var go = document.createElement('span'); go.className = 'go'; go.textContent = 'ادامهٔ خبر ↗';
+    a.appendChild(go);
+    return a;
+  }
+  function fail() {
+    if (live) { live.textContent = 'به‌روزرسانی موقتاً در دسترس نیست'; }
+    if (grid) {
+      grid.innerHTML = '';
+      var d = document.createElement('div'); d.className = 'nw-empty';
+      d.textContent = 'اخبار در این لحظه بارگذاری نشد. لطفاً بعداً مراجعه کنید یا از طریق تماس با کارگزاری آخرین بخشنامه‌ها را بگیرید.';
+      grid.appendChild(d);
+    }
+    if (note) note.hidden = false;
+  }
+  if (grid) {
+    fetch('./news.json', { cache: 'no-store' }).then(function (r) {
+      if (!r.ok) throw new Error('http ' + r.status);
+      return r.json();
+    }).then(function (data) {
+      var items = (data && data.items) || [];
+      if (!items.length) { fail(); return; }
+      grid.innerHTML = '';
+      items.slice(0, 9).forEach(function (it) { grid.appendChild(card(it)); });
+      if (live) { live.innerHTML = '<i></i>' + 'به‌روزرسانی: ' + fmtDate(data.updatedAt || ''); }
+    }).catch(fail);
+  }
+})();
+</script>
+
 </body>
 </html>
