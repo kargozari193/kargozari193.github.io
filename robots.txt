@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://kargozari193.github.io/sitemap.xml

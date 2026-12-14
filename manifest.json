@@ -1,0 +1,31 @@
+{
+  "name": "کارگزاری رسمی بیمهٔ تأمین اجتماعی تنکابن — کد ۱۹۳",
+  "short_name": "کارگزاری ۱۹۳",
+  "description": "خدمات بیمهٔ تأمین اجتماعی در تنکابن: بیمهٔ اجباری، مشاغل آزاد، بازنشستگی، کارفرمایی و جدول حقوق.",
+  "lang": "fa",
+  "dir": "rtl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f7f4ec",
+  "theme_color": "#0b1b33",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
