@@ -402,6 +402,29 @@ html[data-t=d] .nw-live{background:rgba(20,160,100,.16)}
 html[data-t=d] .appband{background:linear-gradient(150deg,#0a1626,#123152 62%,#183f63)}
 html[data-t=d] .btn.bgh:hover{background:rgba(201,162,39,.16)}
 
+/* ==== رفع سرریز افقی موبایل (۱۴۰۵/۰۹/۲۴) ==== */
+.gr>*{min-width:0}
+.cd{min-width:0}
+.tw{max-width:100%}
+.hin>*,.hc,.hi{min-width:0}
+.hc{flex-wrap:wrap}
+/* لینک پرش با تکنیک خارج از جریان بدون ایجاد اسکرول افقی */
+.skp{position:absolute;top:-200px;inset-inline-start:.5rem;transition:top .2s}
+.skp:focus{top:.5rem;inset-inline-start:.5rem}
+@media(max-width:540px){
+  .hi{gap:.35rem}
+  .br{min-width:0;flex:1 1 auto;overflow:hidden}
+  .bt{min-width:0;overflow:hidden}
+  .bt strong{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .ha{flex:0 0 auto;gap:0}
+  .ic{width:32px;height:32px;font-size:.95rem}
+  .ha .bs{display:none}
+  .bt strong{font-size:.84rem;line-height:1.35}
+  .bt small{font-size:.66rem}
+  .md{width:38px;height:38px;border-radius:11px;font-size:15px}
+  .hero{padding-inline:12px}
+}
+
 </style>
 </head>
 <body>
