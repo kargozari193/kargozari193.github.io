@@ -877,6 +877,7 @@ html[data-t=d] .sv-bk:before{background-image:url("./sso-white.png")}
 .bn{margin-top:.8rem;padding:.72rem .92rem;border-radius:13px;font-size:.83rem;background:#FFF7E6;border:1px solid #F0D9A6;color:#5B3A12}
 html[data-t=d] .bn{background:rgba(232,192,119,.1);border-color:rgba(232,192,119,.36);color:var(--i)}
 .nt{color:var(--m)}
+.bn a{color:inherit;font-weight:800;text-decoration:underline;text-underline-offset:2px}
 .lv-card{margin-top:.9rem}
 .lv-tb td:first-child{white-space:nowrap;color:var(--g)}
 .lv-tb .yes{color:var(--emerald-ink);font-weight:900}
@@ -1612,12 +1613,12 @@ code{background:var(--soft-v);border-radius:6px;color:var(--g)}
 </section>
 
 <section class="w sec" id="sl">
-<div class="h2"><h2>جدول حقوق و دستمزد</h2><p>مبنای محاسبهٔ حق بیمه — با انتخاب سال.</p></div>
+<div class="h2"><h2>جدول حقوق و دستمزد ۱۴۰۵</h2><p>مبنای محاسبهٔ حق بیمه — ارقام مصوب سال ۱۴۰۵؛ سال‌های بعد بر اساس منابع رسمی به‌روزرسانی می‌شود.</p></div>
 <div class="cd">
 <div class="shd"><label class="fd fi"><span>سال</span><select id="sy" aria-label="سال"></select></label><p class="smt" id="sm"></p></div>
 <div class="tw"><table class="tb"><thead><tr><th>شرح</th><th>مبلغ (تومان)</th></tr></thead><tbody id="sb"><tr><td colspan="2" class="mu">در حال بارگذاری…</td></tr></tbody></table></div>
 <div class="bn" id="sn" hidden></div>
-<p class="nt">اعداد جدول از مصوبهٔ شورای عالی کار گرفته می‌شود و مبنای محاسبهٔ حق بیمه است. اطلاعات این جدول اطلاع‌رسانی است و مبلغ قطعی هر پرونده با لیست تأییدشدهٔ کارگزاری مشخص می‌شود.</p>
+<p class="nt">ارقام این جدول بر پایهٔ بخشنامهٔ رسمی «تعیین حداقل مزد کارگران سال ۱۴۰۵» (مصوبهٔ شورای عالی کار — وزارت تعاون، کار و رفاه اجتماعی) و مصوبهٔ افزایش بن کارگری است و مبنای محاسبهٔ حق بیمه قرار می‌گیرد. سال‌های بعد بر اساس منابع رسمی به‌روزرسانی می‌شود. اطلاعات این جدول اطلاع‌رسانی است و مبلغ قطعی هر پرونده با لیست تأییدشدهٔ کارگزاری مشخص می‌شود.</p>
 <noscript><div class="bn">برای محاسبهٔ تعاملی و انتخاب سال، جاوااسکریپت مرورگر باید فعال باشد. ارقام رسمی ۱۴۰۵: حداقل مزد ماهانه ۱۶٬۶۲۵٬۵۵۰ تومان · حداقل مزد روزانه ۵۵۴٬۱۸۵ تومان · حق مسکن ۳٬۰۰۰٬۰۰۰ تومان · حق اولاد (هر فرزند) ۱٬۶۶۲٬۵۵۵ تومان · بن کارگری ۵٬۲۰۰٬۰۰۰ تومان.</div></noscript>
 </div>
 </section>
@@ -1802,7 +1803,10 @@ code{background:var(--soft-v);border-radius:6px;color:var(--g)}
 "use strict";
 var SITE={neshan:"https://neshan.org/maps/search/%DA%A9%D8%A7%D8%B1%DA%AF%D8%B2%D8%A7%D8%B1%DB%8C%20%D8%A8%DB%8C%D9%85%D9%87%20%D8%AA%D9%86%DA%A9%D8%A7%D8%A8%D9%86",balad:"https://balad.ir/search?query=%DA%A9%D8%A7%D8%B1%DA%AF%D8%B2%D8%A7%D8%B1%DB%8C%20%D8%A8%DB%8C%D9%85%D9%87%20%D8%AA%D9%86%DA%A9%D8%A7%D8%A8%D9%86"};
 var SALARY={updated:"۱۴۰۵/۰۹/۲۳",
- source:"مصوبهٔ شورای عالی کار (دستمزد ۱۴۰۵) — بازتاب خبرگزاری مهر و خبرآنلاین؛ مبالغ به تومان",
+ source:"بخشنامهٔ تعیین حداقل مزد کارگران سال ۱۴۰۵ (شمارهٔ ۲۲۴۸ — مصوبهٔ ۶۶۸۲ شورای عالی کار، ۳۱ فروردین ۱۴۰۵)، وزارت تعاون، کار و رفاه اجتماعی؛ افزایش بن کارگری به ۵٬۲۰۰٬۰۰۰ تومان بر اساس مصوبهٔ ۱۸ آذر ۱۴۰۵ شورای عالی کار؛ مبالغ به تومان",
+ sourceUrls:[
+  {t:"بخشنامهٔ رسمی وزارت کار",u:"https://www.mcls.gov.ir/fa/law/2048/%D8%A8%D8%AE%D8%B4%D9%86%D8%A7%D9%85%D9%87-%D8%AA%D8%B9%DB%8C%DB%8C%D9%86-%D8%AD%D8%AF%D8%A7%D9%82%D9%84-%D9%85%D8%B2%D8%AF-%DA%A9%D8%A7%D8%B1%DA%AF%D8%B1%D8%A7%D9%86-%D8%B3%D8%A7%D9%84-1405"},
+  {t:"مصوبهٔ افزایش بن کارگری",u:"https://khabaronline.ir/news/2313277/"}],
  years:[
   {year:1405,verified:true,
    minMonthly:16625550,
@@ -1875,7 +1879,7 @@ if(r.grocery)L.push(["بن کارگری / کمک‌هزینهٔ خواروبار
 sb.innerHTML=L.map(function(l,i){return "<tr"+(i===6&&b?' style="font-weight:800"':"")+"><td>"+l[0]+"</td><td><b>"+l[1]+"</b></td></tr>"}).join("");
 sm.textContent="سال "+fa(r.year).replace(/[٬,]/g,"")+" · به‌روزرسانی: "+SALARY.updated;
 sn.hidden=false;
-sn.innerHTML="منبع: "+SALARY.source+". مبلغ قطعی هر پرونده بر اساس لیست تأییدشدهٔ کارگزاری تعیین می‌شود."}
+sn.innerHTML="منبع: "+SALARY.source+". "+SALARY.sourceUrls.map(function(x){return '<a href="'+x.u+'" target="_blank" rel="noopener noreferrer nofollow">'+x.t+"</a>"}).join(" · ")+". مبلغ قطعی هر پرونده بر اساس لیست تأییدشدهٔ کارگزاری تعیین می‌شود."}
 (function(){var rows=SALARY.years.filter(function(x){return x.verified>0}).sort(function(a,b){return b.year-a.year}),c=py();
 sy.innerHTML=rows.map(function(r){return '<option value="'+r.year+'">'+fa(r.year).replace(/[٬,]/g,"")+"</option>"}).join("");
 var h=rows.some(function(r){return +r.year===c});if(rows.length){sy.value=String(h?c:rows[0].year);}
