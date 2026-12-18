@@ -57,7 +57,51 @@
    "telephone": [
     "+981154224577",
     "+981154232717",
-    "+989111926288"
+    "+981154211367",
+    "+989111926288",
+    "+989198710128"
+   ],
+   "contactPoint": [
+    {
+     "@type": "ContactPoint",
+     "telephone": "+981154224577",
+     "contactType": "customer service",
+     "name": "خط اصلی — درآمد و پرداخت",
+     "areaServed": "IR",
+     "availableLanguage": "fa"
+    },
+    {
+     "@type": "ContactPoint",
+     "telephone": "+981154232717",
+     "contactType": "customer service",
+     "name": "خط دوم — مدارک پزشکی",
+     "areaServed": "IR",
+     "availableLanguage": "fa"
+    },
+    {
+     "@type": "ContactPoint",
+     "telephone": "+981154211367",
+     "contactType": "customer service",
+     "name": "خط سوم — نام‌نویسی",
+     "areaServed": "IR",
+     "availableLanguage": "fa"
+    },
+    {
+     "@type": "ContactPoint",
+     "telephone": "+989111926288",
+     "contactType": "management",
+     "name": "مدیریت — یدالله صمدی",
+     "areaServed": "IR",
+     "availableLanguage": "fa"
+    },
+    {
+     "@type": "ContactPoint",
+     "telephone": "+989198710128",
+     "contactType": "technical support",
+     "name": "توسعه‌دهنده: کاظم حشمتی پور",
+     "areaServed": "IR",
+     "availableLanguage": "fa"
+    }
    ],
    "address": {
     "@type": "PostalAddress",
@@ -380,8 +424,13 @@ img{max-width:100%;height:auto}
 .fbrand .fb-logo b{display:block;color:#fff;font-size:.98rem;font-weight:900;line-height:1.5}
 .fbrand .fb-logo small{display:block;color:#9fb2c8;font-size:.74rem}
 .fbrand p{font-size:.84rem;color:#b9c7d9;line-height:1.9}
-.fbrand .fphones{display:flex;flex-wrap:wrap;gap:.35rem .9rem;margin-top:.45rem;font-size:.84rem}
-.fbrand .fphones a{color:var(--gold2);font-weight:700;direction:ltr;unicode-bidi:embed}
+.fbrand .fphones{display:grid;gap:0;margin-top:.6rem;font-size:.84rem;border:1px solid rgba(255,255,255,.13);border-radius:13px;overflow:hidden;background:rgba(255,255,255,.035)}
+.fbrand .fphones a{display:flex;align-items:center;justify-content:space-between;gap:.15rem .75rem;flex-wrap:wrap;padding:.46rem .68rem;border-top:1px solid rgba(255,255,255,.09);color:var(--gold2);font-weight:700;min-width:0;transition:background .15s ease}
+.fbrand .fphones a:first-child{border-top:0}
+.fbrand .fphones a:hover{background:rgba(232,198,90,.08);text-decoration:none}
+.fbrand .fphones a span{color:#c9d5e4;font-weight:600;font-size:.78rem;line-height:1.65;min-width:0}
+.fbrand .fphones a b{font-weight:800;color:var(--gold2);direction:ltr;unicode-bidi:isolate;white-space:nowrap;font-size:.86rem;margin-inline-start:auto}
+.fbrand .fphones a:last-child{background:rgba(232,198,90,.07)}
 .ftr h3{color:#fff;font-size:.92rem;font-weight:900;margin-bottom:.55rem}
 .ftr nav{display:grid;gap:.3rem}
 .ftr nav a{color:#c9d5e4;font-size:.84rem;padding:.12rem 0}
@@ -389,6 +438,7 @@ img{max-width:100%;height:auto}
 .fbot{border-top:1px solid rgba(255,255,255,.12);margin-top:1.3rem;padding-top:.85rem;display:grid;gap:.25rem}
 .fbot p{font-size:.78rem;color:#93a5bc;line-height:1.9}
 .fbot .sig{color:#e8c65a;font-weight:700}
+.fbot .sig [dir="ltr"]{direction:ltr;unicode-bidi:isolate;white-space:nowrap}
 /* ---------- واکنش‌گرا ---------- */
 @media(max-width:960px){
   .hero-in{grid-template-columns:1fr;gap:1.1rem}
@@ -418,6 +468,8 @@ img{max-width:100%;height:auto}
   .hero-card{width:100%}
   .hero-card img{width:112px;height:112px}
   .brand img{width:32px;height:35px}
+  .fbrand .fphones a{padding:.44rem .58rem;gap:.1rem .5rem}
+  .fbrand .fphones a b{font-size:.82rem}
 }
 @media(prefers-reduced-motion:reduce){
   *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
@@ -457,7 +509,7 @@ img{max-width:100%;height:auto}
       <p class="lead">پرداخت حق بیمهٔ تأمین اجتماعی در تنکابن یک مهلت روشن دارد: تا پایان ماه بعد از ماه کارکرد. در این راهنما می‌بینید نرخ ۳۰٪ چگونه میان بیمه‌شده، کارفرما و دولت تقسیم می‌شود، فیش را چگونه دریافت و بررسی کنید، دیرکرد چه پیامدی دارد و از چه اشتباهاتی باید پرهیز کرد. برای پرداخت این ماه، نوبت آنلاین واحد ۱ «پرداخت بیمه» — آزمایشی و رایگان — در دسترس است.</p>
       <div class="cta-row">
         <a class="btn btn-gold" href="https://www.kargozari193.workers.dev/?unit=1" target="_blank" rel="noopener">ثبت نوبت آنلاین (آزمایشی و رایگان)</a>
-        <a class="btn btn-ghost" href="tel:+981154224577">تماس: ۰۱۱-۵۴۲۲۴۵۷۷</a>
+        <a class="btn btn-ghost" href="tel:+981154224577">تماس: <span dir="ltr">۰۱۱-۵۴۲۲۴۵۷۷</span></a>
       </div>
       <p class="hero-note">نوبت آنلاین کارگزاری ۱۹۳ هم‌اکنون آزمایشی و رایگان است؛ اگر سامانه در شبکهٔ شما باز نشد، تلفنی یا حضوری هماهنگ کنید.</p>
     </div>
@@ -474,9 +526,9 @@ img{max-width:100%;height:auto}
 <section id="mohlat-mabna"><h2>پرداخت حق بیمه تأمین اجتماعی؛ مهلت و مبنای محاسبه</h2><div class="prose"><p>حق بیمهٔ اجباری بر پایهٔ حقوق و مزایای مشمول در هر ماه محاسبه می‌شود و مهلت پرداخت آن، مانند ارسال لیست، <strong>تا پایان ماه بعد از ماه کارکرد</strong> است. مبلغ قطعی بر اساس لیست تأییدشده تعیین می‌شود؛ پس اول لیست ماه نهایی شود و بعد پرداخت انجام گیرد.</p><p>ماشین‌حساب تقریبی و جدول حقوق ۱۴۰۵ در <a href="/#pr">بخش پرداخت حق بیمه صفحهٔ اصلی</a> است و نرخ‌ها را در پایگاه رسمی <a href="https://www.tamin.ir/" target="_blank" rel="noopener noreferrer">سازمان تأمین اجتماعی</a> ببینید. اگر کارگاه دارید، <a href="/list-bime-kargah/">راهنمای لیست بیمه و کارگاه</a> مسیر را گام‌به‌گام توضیح می‌دهد.</p></div></section>
 <section id="nokh-30"><h2>نرخ ۳۰٪ حق بیمه؛ هر سهم چقدر است؟</h2><p class="intro">نرخ کل حق بیمهٔ اجباری ۳۰٪ است که میان سه طرف تقسیم می‌شود:</p><div class="cards"><article class="card"><div class="ic" aria-hidden="true">👤</div><h3>بیمه‌شده — ۷٪</h3><p>این سهم از حقوق کارگر کسر و همراه سهم کارفرما پرداخت می‌شود؛ اگر کسر نشود، تعهد کارفرما برای پرداخت کل حق بیمه از بین نمی‌رود.</p></article><article class="card"><div class="ic" aria-hidden="true">🏭</div><h3>کارفرما — ۲۰٪</h3><p>بخش اصلی حق بیمه بر عهدهٔ کارفرماست و او موظف است آن را در مهلت مقرر بپردازد؛ این سهم جدا از ۷٪ سهم بیمه‌شده است.</p></article><article class="card"><div class="ic" aria-hidden="true">🏛️</div><h3>دولت — ۳٪</h3><p>این سهم از سوی دولت تأمین می‌شود و در نرخ کل ۳۰٪ لحاظ می‌گردد.</p></article><article class="card"><div class="ic" aria-hidden="true">🧾</div><h3>جمع — ۳۰٪</h3><p>مبنای محاسبه، حقوق و مزایای مشمول حق بیمه در هر ماه است؛ مبلغ نهایی با لیست تأییدشده تعیین می‌شود.</p></article></div></section>
 <section id="gamha-pardakht"><h2>پرداخت حق بیمه و فیش در پنج گام</h2><p class="intro">اگر کارفرما هستید یا وضعیت پرداخت را پیگیری می‌کنید، این ترتیب کار را ساده می‌کند:</p><ol class="steps"><li><h3>نهایی‌کردن لیست ماه</h3> <p>ابتدا لیست بیمه‌شدگان با دستمزد و ساعات کار نهایی و ارسال می‌شود؛ پرداخت بدون لیست تأییدشده ممکن است به مغایرت منجر شود.</p></li><li><h3>دریافت و بررسی فیش</h3> <p>فیش‌های واریزی را حضوری دریافت و بررسی کنید؛ نام کارگاه، ماه، مبلغ و سهم‌ها را با لیست تطبیق دهید.</p></li><li><h3>پرداخت در مهلت مقرر</h3> <p>مبلغ حق بیمه را تا پایان ماه بعد از ماه کارکرد بپردازید. پرداخت حضوری و بر پایهٔ فیش روشی است که سایت کارگزاری به آن اشاره کرده؛ برای روش‌های دیگر، رویهٔ جاری سازمان و کارگزاری را بپرسید.</p></li><li><h3>نگهداری فیش و رسید</h3> <p>رسید و فیش پرداخت را تا تسویه‌حساب و بازرسی نگه دارید؛ این اسناد در بررسی حساب کارگاه و سابقهٔ بیمه‌شدگان مستند اصلی هستند.</p></li><li><h3>پیگیری مغایرت یا دیرکرد</h3> <p>اگر مبلغ با لیست نمی‌خواند یا مهلت گذشته، همان هفته با کارگزاری مطرح کنید تا لیست اصلاحی یا وضعیت بدهی و جریمه بررسی شود.</p></li></ol></section>
-<section id="ravesh-ha"><h2>روش‌های پرداخت حق بیمه؛ فیش، حضوری و نوبت واحد ۱</h2><div class="prose"><p>در سایت کارگزاری دربارهٔ پرداخت فیش آمده است: «فیش‌های واریزی را حضوری دریافت و بررسی کنید.» قابلیت «پرداخت آنلاین» هم در بخش «به‌زودی» معرفی شده و هنوز فعال نیست؛ پس فعلاً پرداخت را بر اساس رویهٔ جاری سازمان و کارگزاری (حضوری و با فیش) هماهنگ کنید و اگر روش جدیدی اعلام شد، از کارگزاری بپرسید.</p><p>برای اینکه در صف معطل نشوید، <strong>نوبت آنلاین — آزمایشی و رایگان</strong> واحد ۱ «پرداخت بیمه» را از <a href="/#booking">بخش نوبت آنلاین صفحهٔ اصلی</a> یا <a href="/kargozari-193-tonekabon/">صفحهٔ کارگزاری ۱۹۳ تنکابن</a> رزرو کنید. نوبت‌ها شنبه تا پنجشنبه در بازه‌های ۳۰ دقیقه‌ای ۸:۰۰ تا ۱۲:۳۰ است؛ ظرفیت هر بازه ۳ نفر و سقف هر واحد ۳۰ نوبت در روز. اگر سامانه در شبکهٔ شما باز نشد، تلفنی یا حضوری نوبت بگیرید.</p><p>نشانی کارگزاری: تنکابن، میدان هفت تیر، خیابان فردوسی غربی، نبش کوچه گل شقایق؛ ساعات کاری: شنبه تا چهارشنبه ۷:۳۰ تا ۱۴:۱۵ و پنجشنبه ۷:۳۰ تا ۱۳:۱۵ (جمعه تعطیل)؛ خط اصلی: ۰۱۱-۵۴۲۲۴۵۷۷.</p></div></section>
+<section id="ravesh-ha"><h2>روش‌های پرداخت حق بیمه؛ فیش، حضوری و نوبت واحد ۱</h2><div class="prose"><p>در سایت کارگزاری دربارهٔ پرداخت فیش آمده است: «فیش‌های واریزی را حضوری دریافت و بررسی کنید.» قابلیت «پرداخت آنلاین» هم در بخش «به‌زودی» معرفی شده و هنوز فعال نیست؛ پس فعلاً پرداخت را بر اساس رویهٔ جاری سازمان و کارگزاری (حضوری و با فیش) هماهنگ کنید و اگر روش جدیدی اعلام شد، از کارگزاری بپرسید.</p><p>برای اینکه در صف معطل نشوید، <strong>نوبت آنلاین — آزمایشی و رایگان</strong> واحد ۱ «پرداخت بیمه» را از <a href="/#booking">بخش نوبت آنلاین صفحهٔ اصلی</a> یا <a href="/kargozari-193-tonekabon/">صفحهٔ کارگزاری ۱۹۳ تنکابن</a> رزرو کنید. نوبت‌ها شنبه تا پنجشنبه در بازه‌های ۳۰ دقیقه‌ای ۸:۰۰ تا ۱۲:۳۰ است؛ ظرفیت هر بازه ۳ نفر و سقف هر واحد ۳۰ نوبت در روز. اگر سامانه در شبکهٔ شما باز نشد، تلفنی یا حضوری نوبت بگیرید.</p><p>نشانی کارگزاری: تنکابن، میدان هفت تیر، خیابان فردوسی غربی، نبش کوچه گل شقایق؛ ساعات کاری: شنبه تا چهارشنبه ۷:۳۰ تا ۱۴:۱۵ و پنجشنبه ۷:۳۰ تا ۱۳:۱۵ (جمعه تعطیل)؛ خط اصلی: <span dir="ltr">۰۱۱-۵۴۲۲۴۵۷۷</span>.</p></div></section>
 <section id="eshtebahat"><h2>اشتباهات رایج در پرداخت حق بیمه</h2><p class="intro">این موارد بیشترین علت دیرکرد و بدهی است:</p><ul class="chk"><li>پرداخت بدون ارسال یا تأیید لیست؛ اول لیست ماه نهایی شود، بعد پرداخت.</li><li>عقب انداختن پرداخت به روزهای آخر مهلت؛ در صورت خطای بانکی یا نقص فیش، فرصت جبران نمی‌ماند.</li><li>تطبیق ندادن مبلغ فیش با لیست؛ سهم ۷٪ و ۲۰٪ و مزایای مشمول را دوباره بررسی کنید.</li><li>نگه‌نداشتن فیش و رسید؛ در بازرسی و تسویه‌حساب لازم می‌شود.</li><li>بی‌توجهی به بدهی و جریمهٔ دیرکرد؛ بدهی کوچک ماه‌به‌ماه بزرگ می‌شود و مانع تعهدات است.</li><li>پرداخت نکردن سهم ۷٪ کسرشده از حقوق کارگر؛ این مبلغ امانت نزد کارفرماست و باید پرداخت شود.</li></ul></section>
-<aside class="callout warn"><p><strong>هشدار:</strong> پرداخت دیرهنگام مشمول جریمهٔ دیرکرد است و برای کارگاه بدهی ایجاد می‌کند؛ مبلغ دقیق جریمه طبق مقررات و بخشنامهٔ سال جاری سازمان محاسبه می‌شود و تشخیص نهایی با سازمان تأمین اجتماعی است. حساب معوقه و جرایم دیرکرد در چارچوب طرح‌های قانونی قابل تقسیط یا بخشودگی است (مشروط)؛ بررسی آن با کارگزاری است. این راهنما جایگزین پاسخ رسمی نیست.</p><p>اگر سابقه‌تان قطع شده، <a href="/sabeghe-bime/">صفحهٔ سابقهٔ بیمه</a> را ببینید؛ برای کسانی که رابطهٔ کارگری ندارند، <a href="/bime-moshaghel-azad/">بیمهٔ مشاغل آزاد</a> و <a href="/list-bime-kargah/">لیست بیمه و کارگاه</a> راهنمای بعدی هستند. برای پرداخت این ماه، نوبت واحد ۱ را بگیرید و اگر سامانه باز نشد تلفنی یا حضوری هماهنگ کنید: ۰۱۱-۵۴۲۲۴۵۷۷.</p></aside>
+<aside class="callout warn"><p><strong>هشدار:</strong> پرداخت دیرهنگام مشمول جریمهٔ دیرکرد است و برای کارگاه بدهی ایجاد می‌کند؛ مبلغ دقیق جریمه طبق مقررات و بخشنامهٔ سال جاری سازمان محاسبه می‌شود و تشخیص نهایی با سازمان تأمین اجتماعی است. حساب معوقه و جرایم دیرکرد در چارچوب طرح‌های قانونی قابل تقسیط یا بخشودگی است (مشروط)؛ بررسی آن با کارگزاری است. این راهنما جایگزین پاسخ رسمی نیست.</p><p>اگر سابقه‌تان قطع شده، <a href="/sabeghe-bime/">صفحهٔ سابقهٔ بیمه</a> را ببینید؛ برای کسانی که رابطهٔ کارگری ندارند، <a href="/bime-moshaghel-azad/">بیمهٔ مشاغل آزاد</a> و <a href="/list-bime-kargah/">لیست بیمه و کارگاه</a> راهنمای بعدی هستند. برای پرداخت این ماه، نوبت واحد ۱ را بگیرید و اگر سامانه باز نشد تلفنی یا حضوری هماهنگ کنید: <span dir="ltr">۰۱۱-۵۴۲۲۴۵۷۷</span>.</p></aside>
 <section id="faq" aria-labelledby="faq-title">
   <h2 id="faq-title">پرسش‌های متداول</h2>
   <div class="faq"><details><summary>مهلت پرداخت حق بیمه تأمین اجتماعی چه زمانی است؟</summary><p>مهلت پرداخت حق بیمه، مانند ارسال لیست، تا پایان ماه بعد از ماه کارکرد است. پرداخت را به روزهای آخر موکول نکنید تا در صورت نقص یا خطا، فرصت پیگیری داشته باشید.</p></details>
@@ -495,10 +547,10 @@ img{max-width:100%;height:auto}
 </section>
 <section class="wrap ctaband" aria-label="اقدام">
   <div class="cta-in">
-    <div><h2>پرداخت این ماه را عقب نیندازید</h2><p>نوبت آنلاین واحد ۱ «پرداخت بیمه» را ثبت کنید؛ نوبت آنلاین — آزمایشی و رایگان است. یا تلفنی/حضوری هماهنگ کنید: ۰۱۱-۵۴۲۲۴۵۷۷؛ اگر سامانه باز نشد، تلفنی یا حضوری نوبت بگیرید.</p></div>
+    <div><h2>پرداخت این ماه را عقب نیندازید</h2><p>نوبت آنلاین واحد ۱ «پرداخت بیمه» را ثبت کنید؛ نوبت آنلاین — آزمایشی و رایگان است. یا تلفنی/حضوری هماهنگ کنید: <span dir="ltr">۰۱۱-۵۴۲۲۴۵۷۷</span>؛ اگر سامانه باز نشد، تلفنی یا حضوری نوبت بگیرید.</p></div>
     <div class="cta-actions">
       <a class="btn btn-gold" href="https://www.kargozari193.workers.dev/?unit=1" target="_blank" rel="noopener">نوبت آنلاین (آزمایشی و رایگان)</a>
-      <a class="btn btn-ghost" href="tel:+981154224577">تماس: ۰۱۱-۵۴۲۲۴۵۷۷</a>
+      <a class="btn btn-ghost" href="tel:+981154224577">تماس: <span dir="ltr">۰۱۱-۵۴۲۲۴۵۷۷</span></a>
     </div>
   </div>
 </section>
@@ -508,7 +560,13 @@ img{max-width:100%;height:auto}
     <div class="fbrand">
       <div class="fb-logo"><img src="/sso-white.png" alt="آرم رسمی سازمان تأمین اجتماعی" width="34" height="37"><div><b>کارگزاری رسمی بیمهٔ تأمین اجتماعی تنکابن</b><small>کد رسمی ۱۹۳ · مدیریت: یدالله صمدی</small></div></div>
       <p>تنکابن، میدان هفت تیر، خیابان فردوسی غربی، نبش کوچه گل شقایق<br>ساعات کاری: شنبه تا چهارشنبه ۷:۳۰–۱۴:۱۵ · پنجشنبه ۷:۳۰–۱۳:۱۵ · جمعه تعطیل</p>
-      <div class="fphones"><a href="tel:+981154224577">۰۱۱-۵۴۲۲۴۵۷۷</a><a href="tel:+981154232717">۰۱۱-۵۴۲۳۲۷۱۷</a><a href="tel:+989111926288">۰۹۱۱-۱۹۲۶۲۸۸</a></div>
+      <div class="fphones">
+        <a href="tel:+981154224577"><span>خط اصلی — درآمد و پرداخت</span><b dir="ltr">۰۱۱-۵۴۲۲۴۵۷۷</b></a>
+        <a href="tel:+981154232717"><span>خط دوم — مدارک پزشکی</span><b dir="ltr">۰۱۱-۵۴۲۳۲۷۱۷</b></a>
+        <a href="tel:+981154211367"><span>خط سوم — نام‌نویسی</span><b dir="ltr">۰۱۱-۵۴۲۱۱۳۶۷</b></a>
+        <a href="tel:+989111926288"><span>مدیریت (موبایل)</span><b dir="ltr">۰۹۱۱-۱۹۲۶۲۸۸</b></a>
+        <a href="tel:+989198710128"><span>توسعه‌دهنده — کاظم حشمتی پور</span><b dir="ltr">۰۹۱۹-۸۷۱۰۱۲۸</b></a>
+      </div>
     </div>
     <div>
       <h3>راهنماهای بیمه</h3>
@@ -530,7 +588,7 @@ img{max-width:100%;height:auto}
   <div class="wrap fbot">
     <p>© ۱۴۰۵ کارگزاری رسمی بیمهٔ تأمین اجتماعی تنکابن — کد ۱۹۳ · مدیریت: یدالله صمدی · تمامی حقوق محفوظ است.</p>
     <p>این صفحه اطلاع‌رسانی و آموزشی است و جایگزین پاسخ رسمی سازمان تأمین اجتماعی (<a href="https://www.tamin.ir/" target="_blank" rel="noopener noreferrer" style="color:#e8c65a">tamin.ir</a>) یا بخشنامه‌های رسمی نیست؛ مبلغ و شرایط قطعی هر پرونده با کارگزاری و سازمان است.</p>
-    <p class="sig">امضا: کاظم حشمتی پور — برنامه نویس — مرداد — 09198710128</p>
+    <p class="sig">امضا: کاظم حشمتی پور — برنامه نویس — مرداد — <span dir="ltr">۰۹۱۹-۸۷۱۰۱۲۸</span></p>
   </div>
 </footer>
 </body>

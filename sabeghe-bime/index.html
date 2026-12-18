@@ -57,7 +57,51 @@
    "telephone": [
     "+981154224577",
     "+981154232717",
-    "+989111926288"
+    "+981154211367",
+    "+989111926288",
+    "+989198710128"
+   ],
+   "contactPoint": [
+    {
+     "@type": "ContactPoint",
+     "telephone": "+981154224577",
+     "contactType": "customer service",
+     "name": "خط اصلی — درآمد و پرداخت",
+     "areaServed": "IR",
+     "availableLanguage": "fa"
+    },
+    {
+     "@type": "ContactPoint",
+     "telephone": "+981154232717",
+     "contactType": "customer service",
+     "name": "خط دوم — مدارک پزشکی",
+     "areaServed": "IR",
+     "availableLanguage": "fa"
+    },
+    {
+     "@type": "ContactPoint",
+     "telephone": "+981154211367",
+     "contactType": "customer service",
+     "name": "خط سوم — نام‌نویسی",
+     "areaServed": "IR",
+     "availableLanguage": "fa"
+    },
+    {
+     "@type": "ContactPoint",
+     "telephone": "+989111926288",
+     "contactType": "management",
+     "name": "مدیریت — یدالله صمدی",
+     "areaServed": "IR",
+     "availableLanguage": "fa"
+    },
+    {
+     "@type": "ContactPoint",
+     "telephone": "+989198710128",
+     "contactType": "technical support",
+     "name": "توسعه‌دهنده: کاظم حشمتی پور",
+     "areaServed": "IR",
+     "availableLanguage": "fa"
+    }
    ],
    "address": {
     "@type": "PostalAddress",
@@ -380,8 +424,13 @@ img{max-width:100%;height:auto}
 .fbrand .fb-logo b{display:block;color:#fff;font-size:.98rem;font-weight:900;line-height:1.5}
 .fbrand .fb-logo small{display:block;color:#9fb2c8;font-size:.74rem}
 .fbrand p{font-size:.84rem;color:#b9c7d9;line-height:1.9}
-.fbrand .fphones{display:flex;flex-wrap:wrap;gap:.35rem .9rem;margin-top:.45rem;font-size:.84rem}
-.fbrand .fphones a{color:var(--gold2);font-weight:700;direction:ltr;unicode-bidi:embed}
+.fbrand .fphones{display:grid;gap:0;margin-top:.6rem;font-size:.84rem;border:1px solid rgba(255,255,255,.13);border-radius:13px;overflow:hidden;background:rgba(255,255,255,.035)}
+.fbrand .fphones a{display:flex;align-items:center;justify-content:space-between;gap:.15rem .75rem;flex-wrap:wrap;padding:.46rem .68rem;border-top:1px solid rgba(255,255,255,.09);color:var(--gold2);font-weight:700;min-width:0;transition:background .15s ease}
+.fbrand .fphones a:first-child{border-top:0}
+.fbrand .fphones a:hover{background:rgba(232,198,90,.08);text-decoration:none}
+.fbrand .fphones a span{color:#c9d5e4;font-weight:600;font-size:.78rem;line-height:1.65;min-width:0}
+.fbrand .fphones a b{font-weight:800;color:var(--gold2);direction:ltr;unicode-bidi:isolate;white-space:nowrap;font-size:.86rem;margin-inline-start:auto}
+.fbrand .fphones a:last-child{background:rgba(232,198,90,.07)}
 .ftr h3{color:#fff;font-size:.92rem;font-weight:900;margin-bottom:.55rem}
 .ftr nav{display:grid;gap:.3rem}
 .ftr nav a{color:#c9d5e4;font-size:.84rem;padding:.12rem 0}
@@ -389,6 +438,7 @@ img{max-width:100%;height:auto}
 .fbot{border-top:1px solid rgba(255,255,255,.12);margin-top:1.3rem;padding-top:.85rem;display:grid;gap:.25rem}
 .fbot p{font-size:.78rem;color:#93a5bc;line-height:1.9}
 .fbot .sig{color:#e8c65a;font-weight:700}
+.fbot .sig [dir="ltr"]{direction:ltr;unicode-bidi:isolate;white-space:nowrap}
 /* ---------- واکنش‌گرا ---------- */
 @media(max-width:960px){
   .hero-in{grid-template-columns:1fr;gap:1.1rem}
@@ -418,6 +468,8 @@ img{max-width:100%;height:auto}
   .hero-card{width:100%}
   .hero-card img{width:112px;height:112px}
   .brand img{width:32px;height:35px}
+  .fbrand .fphones a{padding:.44rem .58rem;gap:.1rem .5rem}
+  .fbrand .fphones a b{font-size:.82rem}
 }
 @media(prefers-reduced-motion:reduce){
   *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
@@ -457,7 +509,7 @@ img{max-width:100%;height:auto}
       <p class="lead">سابقهٔ بیمهٔ تأمین اجتماعی پروندهٔ کاری و بازنشستگی شماست؛ هر ماه پرداخت حق بیمه یک ماه به آن اضافه می‌کند و هر وقفه، رسیدن به بازنشستگی را عقب می‌اندازد. در این صفحه می‌خوانید سابقه چطور ثبت می‌شود، از چه راه‌هایی استعلام می‌شود، کسری سابقه چه علت‌هایی دارد و با بیمهٔ اختیاری، مشاغل آزاد یا ترمیم سابقه چطور می‌توان آن را حفظ و اصلاح کرد.</p>
       <div class="cta-row">
         <a class="btn btn-gold" href="https://www.kargozari193.workers.dev/?unit=2" target="_blank" rel="noopener">ثبت نوبت آنلاین (آزمایشی و رایگان)</a>
-        <a class="btn btn-ghost" href="tel:+981154224577">تماس: ۰۱۱-۵۴۲۲۴۵۷۷</a>
+        <a class="btn btn-ghost" href="tel:+981154224577">تماس: <span dir="ltr">۰۱۱-۵۴۲۲۴۵۷۷</span></a>
       </div>
       <p class="hero-note">نوبت آنلاین کارگزاری ۱۹۳ هم‌اکنون آزمایشی و رایگان است؛ اگر سامانه در شبکهٔ شما باز نشد، تلفنی یا حضوری هماهنگ کنید.</p>
     </div>
@@ -472,11 +524,11 @@ img{max-width:100%;height:auto}
 </section>
 <div class="wrap content">
 <section id="sabeghe-chist"><h2>سابقهٔ بیمهٔ تأمین اجتماعی چگونه ثبت می‌شود و چرا مهم است؟</h2><div class="prose"><p><strong>سابقهٔ بیمهٔ تأمین اجتماعی</strong> از مجموع ماه‌هایی تشکیل می‌شود که برای شما حق بیمه پرداخت و لیست ارسال شده است؛ چه در قالب بیمهٔ اجباری کارگری، چه مشاغل آزاد، اختیاری یا طرح‌های خاص. همین سابقه است که مشخص می‌کند چه زمانی به شرایط بازنشستگی می‌رسید و تعهدات سازمان (مانند مستمری بازنشستگی، ازکارافتادگی یا بازماندگان) چگونه به شما تعلق می‌گیرد.</p><p>نکتهٔ مهم این است که <strong>سابقهٔ غیرپرداخت و لیست‌های ارسال‌نشده از سابقهٔ فرد کسر می‌شود</strong>؛ یعنی صرفِ کارکردن کافی نیست و باید حق بیمه در موعد پرداخت و لیست ارسال شود. به همین دلیل پیگیری زودهنگام مغایرت‌ها و کسری سابقه اهمیت زیادی دارد. شرایط عمومی بازنشستگی را می‌توانید در بخش <a href="/#rt">بازنشستگی</a> سایت ببینید: مردان ۶۰ سال با ۳۰ سال سابقه یا ۶۵ سال با ۱۰ سال سابقه و زنان ۵۵ سال با ۲۰ سال سابقه؛ مشاغل سخت و زیان‌آور مقررات ویژه دارند.</p><p>سند رسمی سابقه، خروجی سامانه‌های سازمان است؛ اطلاعات این صفحه جنبهٔ راهنما دارد و ملاک نهایی، بخشنامه‌ها و سامانه‌های رسمی <a href="https://www.tamin.ir/" target="_blank" rel="noopener noreferrer">سازمان تأمین اجتماعی</a> است.</p></div></section>
-<section id="estelam"><h2>استعلام سابقهٔ بیمه از چه راه‌هایی انجام می‌شود؟</h2><p class="intro">پیش از هر تصمیمی، اول سابقهٔ خود را دقیق ببینید؛ با این مسیرها آشنا شوید.</p><div class="cards"><article class="card"><div class="ic" aria-hidden="true">🔐</div><h3>سامانه‌های رسمی و خدمات غیرحضوری</h3><p>با کد ملی و از طریق سامانه‌های رسمی و خدمات غیرحضوری سازمان تأمین اجتماعی می‌توانید سابقهٔ ثبت‌شده را ببینید؛ خروجی سامانه سند رسمی است و بهتر است نسخه‌ای از آن را نگه دارید.</p></article><article class="card"><div class="ic" aria-hidden="true">🏢</div><h3>مراجعه به کارگزاری ۱۹۳</h3><p>در کارگزاری ۱۹۳ تنکابن می‌توانید سابقه، بدهی و وضعیت پرونده را از طریق سامانه‌های رسمی سازمان استعلام و مغایرت‌ها را پیگیری کنید؛ برای این کار نوبت بگیرید تا پرونده‌تان همان‌جا بررسی شود.</p></article><article class="card"><div class="ic" aria-hidden="true">📂</div><h3>مدارک و سوابق کاغذی</h3><p>بیمه‌نامه‌ها، دفترچه‌ها، لیست‌های بیمه، قرارداد کار و فیش‌های حقوقی قدیمی را جمع کنید؛ این مدارک برای شناسایی دوره‌های ثبت‌نشده یا رفع مغایرت لازم می‌شود.</p></article><article class="card"><div class="ic" aria-hidden="true">☎️</div><h3>تماس تلفنی برای راهنمایی</h3><p>اگر نمی‌دانید از کجا شروع کنید، با ۰۱۱-۵۴۲۲۴۵۷۷ تماس بگیرید تا بگویند چه مدارکی برای بررسی سابقهٔ شما لازم است.</p></article></div></section>
+<section id="estelam"><h2>استعلام سابقهٔ بیمه از چه راه‌هایی انجام می‌شود؟</h2><p class="intro">پیش از هر تصمیمی، اول سابقهٔ خود را دقیق ببینید؛ با این مسیرها آشنا شوید.</p><div class="cards"><article class="card"><div class="ic" aria-hidden="true">🔐</div><h3>سامانه‌های رسمی و خدمات غیرحضوری</h3><p>با کد ملی و از طریق سامانه‌های رسمی و خدمات غیرحضوری سازمان تأمین اجتماعی می‌توانید سابقهٔ ثبت‌شده را ببینید؛ خروجی سامانه سند رسمی است و بهتر است نسخه‌ای از آن را نگه دارید.</p></article><article class="card"><div class="ic" aria-hidden="true">🏢</div><h3>مراجعه به کارگزاری ۱۹۳</h3><p>در کارگزاری ۱۹۳ تنکابن می‌توانید سابقه، بدهی و وضعیت پرونده را از طریق سامانه‌های رسمی سازمان استعلام و مغایرت‌ها را پیگیری کنید؛ برای این کار نوبت بگیرید تا پرونده‌تان همان‌جا بررسی شود.</p></article><article class="card"><div class="ic" aria-hidden="true">📂</div><h3>مدارک و سوابق کاغذی</h3><p>بیمه‌نامه‌ها، دفترچه‌ها، لیست‌های بیمه، قرارداد کار و فیش‌های حقوقی قدیمی را جمع کنید؛ این مدارک برای شناسایی دوره‌های ثبت‌نشده یا رفع مغایرت لازم می‌شود.</p></article><article class="card"><div class="ic" aria-hidden="true">☎️</div><h3>تماس تلفنی برای راهنمایی</h3><p>اگر نمی‌دانید از کجا شروع کنید، با <span dir="ltr">۰۱۱-۵۴۲۲۴۵۷۷</span> تماس بگیرید تا بگویند چه مدارکی برای بررسی سابقهٔ شما لازم است.</p></article></div></section>
 <section id="kasri"><h2>کسری سابقه؛ علت‌ها و گزینه‌های جبران</h2><div class="prose"><p>کسری سابقه یعنی تعداد ماه‌های ثبت‌شده در سامانه کمتر از دوره‌ای است که تصور می‌کنید در آن کار کرده‌اید. علت‌های رایج آن عبارت است از: لیست ارسال‌نشده یا حق بیمهٔ پرداخت‌نشده از سوی کارفرما، قطع رابطهٔ کارگری و وقفه‌های طولانی، دوره‌های بدون بیمه مانند بیکاری، تحصیل یا خانه‌داری، مغایرت اطلاعات هویتی (نام، کد ملی یا شمارهٔ بیمه) که باعث ثبت‌نشدن سابقه می‌شود، و پرونده‌های قدیمی کارگاه‌های تعطیل‌شده.</p><p>برای جبران این کسری، چند مسیر وجود دارد و انتخاب آن به وضعیت فعلی شما بستگی دارد:</p><ul><li><strong>ادامهٔ سابقهٔ قبلی:</strong> اگر قبلاً بیمه‌شده بوده‌اید و رابطهٔ کارگری‌تان قطع شده، بیمهٔ اختیاری برای ادامهٔ همان سابقه بررسی می‌شود. جزئیات را در صفحهٔ <a href="/bime-haye-khas/">بیمه‌های خاص</a> بخوانید.</li><li><strong>مشاغل آزاد:</strong> اگر رابطهٔ کارگری ندارید و خودتان کار می‌کنید، بیمهٔ مشاغل آزاد با سه سطح پوشش امکان ساختن یا ادامهٔ سابقه را می‌دهد؛ توضیحات کامل در <a href="/bime-moshaghel-azad/">بیمهٔ مشاغل آزاد</a>.</li><li><strong>ترمیم یا اصلاح سابقه:</strong> اگر دوره‌ای کار کرده‌اید ولی در سامانه ثبت نشده، می‌توان با ارائهٔ مدارک مثبت اشتغال، موضوع را برای بررسی به سازمان ارائه داد؛ این کار بر اساس ضوابط سازمان و بررسی مدارک انجام می‌شود و نتیجه‌اش از پیش قطعی نیست.</li></ul><p>در هر مسیر، ابتدا باید مدت و علت کسری دقیقاً مشخص شود و بعد دربارهٔ راه‌حل تصمیم گرفت؛ پرداخت حق بیمه هم مهلت و ضوابط خاص خود را دارد که در صفحهٔ <a href="/pardakht-haq-bime/">پرداخت حق بیمه</a> توضیح داده شده است.</p></div></section>
 <section id="tamir"><h2>ترمیم و اصلاح سابقه؛ مسیر بررسی در کارگزاری ۱۹۳</h2><p class="intro">ترمیم یا اصلاح سابقه یک فرایند بررسی‌محور است، نه یک اقدام فوری؛ این گام‌ها به شما کمک می‌کند پرونده را منظم پیش ببرید.</p><ol class="steps"><li><h3>استعلام و تهیهٔ گزارش سابقه</h3> <p>سابقهٔ خود را از سامانه‌های رسمی یا با مراجعه به کارگزاری استعلام کنید و مشخص کنید کدام دوره‌ها در سامانه ثبت نشده است.</p></li><li><h3>جمع‌آوری مدارک مثبت اشتغال</h3> <p>شناسنامه و کارت ملی، سوابق بیمه‌ای قبلی و مدارک دورهٔ مورد اختلاف مانند قرارداد کار، فیش حقوقی، لیست بیمه، گواهی اشتغال و در صورت نیاز شهادت شهود را آماده کنید.</p></li><li><h3>ثبت درخواست و بررسی ضوابط</h3> <p>درخواست شما همراه مدارک به کارگزاری ارائه و بر اساس ضوابط جاری سازمان بررسی می‌شود؛ کارشناس توضیح می‌دهد پرونده در کدام مسیر قرار می‌گیرد و چه نقصی ممکن است داشته باشد.</p></li><li><h3>پیگیری و رفع نقص</h3> <p>اگر مدارک کامل نباشد یا سازمان مستندات بیشتری بخواهد، پرونده در همان مرحله متوقف می‌شود؛ پیگیری به‌موقع و ارائهٔ پاسخ دقیق، زمان بررسی را کوتاه می‌کند.</p></li><li><h3>اعلام نتیجه و دریافت سند</h3> <p>نتیجهٔ بررسی بر اساس ضوابط سازمان اعلام می‌شود؛ اگر سابقه اصلاح شود، در استعلام بعدی قابل مشاهده است. رسید و مستندات مرحله‌ها را نگه دارید.</p></li></ol></section>
 <section id="bazneshastegi"><h2>سابقه برای بازنشستگی؛ شرایط عمومی</h2><p class="intro">سابقهٔ بیمه تعیین‌کنندهٔ زمان بازنشستگی است. شرایط عمومی برای بیمه‌شده‌های مشمول قوانین عمومی به این شرح است و مقررات مشاغل سخت و زیان‌آور و قوانین خاص جداگانه بررسی می‌شود؛ تشخیص نهایی با سازمان تأمین اجتماعی است. توقف طولانی در پرداخت، رسیدن به سابقه را عقب می‌اندازد و پرداخت دیرهنگام مشمول جریمهٔ دیرکرد است. ملاک برقراری مستمری، سابقه و دستمزد مشمول و ضوابط سازمان است.</p><div class="tw"><table class="tbl"><thead><tr><th scope="col">گروه</th><th scope="col">سن</th><th scope="col">سابقه</th></tr></thead><tbody><tr><td>مردان</td><td>۶۰ سال</td><td>۳۰ سال</td></tr><tr><td>مردان</td><td>۶۵ سال</td><td>۱۰ سال</td></tr><tr><td>زنان</td><td>۵۵ سال</td><td>۲۰ سال</td></tr></tbody></table></div></section>
-<aside class="callout warn"><p><strong>نکتهٔ مهم:</strong> ترمیم، اصلاح یا پذیرش سابقه بر اساس ضوابط سازمان تأمین اجتماعی و بررسی مدارک انجام می‌شود و نتیجهٔ آن از پیش قطعی نیست. فقط از مسیر کارگزاری رسمی و سامانه‌های سازمان پیگیری کنید و مدارک و رسیدها را نزد خود نگه دارید. برای بررسی پرونده و نوبت، به <a href="/kargozari-193-tonekabon/">کارگزاری ۱۹۳ تنکابن</a> مراجعه کنید یا نوبت آنلاین — آزمایشی و رایگان — واحد ۲ (نام‌نویسی و مدارک) را از <a href="https://www.kargozari193.workers.dev/?unit=2" target="_blank" rel="noopener noreferrer">سامانهٔ نوبت</a> ثبت کنید؛ اگر سامانه باز نشد، تلفنی (۰۱۱-۵۴۲۲۴۵۷۷) یا حضوری هماهنگ کنید.</p></aside>
+<aside class="callout warn"><p><strong>نکتهٔ مهم:</strong> ترمیم، اصلاح یا پذیرش سابقه بر اساس ضوابط سازمان تأمین اجتماعی و بررسی مدارک انجام می‌شود و نتیجهٔ آن از پیش قطعی نیست. فقط از مسیر کارگزاری رسمی و سامانه‌های سازمان پیگیری کنید و مدارک و رسیدها را نزد خود نگه دارید. برای بررسی پرونده و نوبت، به <a href="/kargozari-193-tonekabon/">کارگزاری ۱۹۳ تنکابن</a> مراجعه کنید یا نوبت آنلاین — آزمایشی و رایگان — واحد ۲ (نام‌نویسی و مدارک) را از <a href="https://www.kargozari193.workers.dev/?unit=2" target="_blank" rel="noopener noreferrer">سامانهٔ نوبت</a> ثبت کنید؛ اگر سامانه باز نشد، تلفنی (<span dir="ltr">۰۱۱-۵۴۲۲۴۵۷۷</span>) یا حضوری هماهنگ کنید.</p></aside>
 <section id="faq" aria-labelledby="faq-title">
   <h2 id="faq-title">پرسش‌های متداول</h2>
   <div class="faq"><details><summary>سابقهٔ بیمهٔ تأمین اجتماعی را چگونه استعلام کنم؟</summary><p>با کد ملی از طریق سامانه‌های رسمی و خدمات غیرحضوری سازمان تأمین اجتماعی، یا با مراجعه به کارگزاری. خروجی سامانه سند رسمی است؛ اطلاعات این صفحه راهنماست و برای بررسی دقیق پرونده، نوبت کارگزاری را بگیرید.</p></details>
@@ -498,7 +550,7 @@ img{max-width:100%;height:auto}
     <div><h2>می‌خواهید وضعیت سابقهٔ خود را بدانید؟</h2><p>برای استعلام، بررسی کسری سابقه و انتخاب مسیر درست (ادامهٔ سابقه، مشاغل آزاد یا بررسی ترمیم)، با کارگزاری ۱۹۳ تنکابن تماس بگیرید یا نوبت آنلاین — آزمایشی و رایگان — واحد ۲ را ثبت کنید. اگر سامانه باز نشد، تلفنی یا حضوری هماهنگ کنید.</p></div>
     <div class="cta-actions">
       <a class="btn btn-gold" href="https://www.kargozari193.workers.dev/?unit=2" target="_blank" rel="noopener">نوبت آنلاین (آزمایشی و رایگان)</a>
-      <a class="btn btn-ghost" href="tel:+981154224577">تماس: ۰۱۱-۵۴۲۲۴۵۷۷</a>
+      <a class="btn btn-ghost" href="tel:+981154224577">تماس: <span dir="ltr">۰۱۱-۵۴۲۲۴۵۷۷</span></a>
     </div>
   </div>
 </section>
@@ -508,7 +560,13 @@ img{max-width:100%;height:auto}
     <div class="fbrand">
       <div class="fb-logo"><img src="/sso-white.png" alt="آرم رسمی سازمان تأمین اجتماعی" width="34" height="37"><div><b>کارگزاری رسمی بیمهٔ تأمین اجتماعی تنکابن</b><small>کد رسمی ۱۹۳ · مدیریت: یدالله صمدی</small></div></div>
       <p>تنکابن، میدان هفت تیر، خیابان فردوسی غربی، نبش کوچه گل شقایق<br>ساعات کاری: شنبه تا چهارشنبه ۷:۳۰–۱۴:۱۵ · پنجشنبه ۷:۳۰–۱۳:۱۵ · جمعه تعطیل</p>
-      <div class="fphones"><a href="tel:+981154224577">۰۱۱-۵۴۲۲۴۵۷۷</a><a href="tel:+981154232717">۰۱۱-۵۴۲۳۲۷۱۷</a><a href="tel:+989111926288">۰۹۱۱-۱۹۲۶۲۸۸</a></div>
+      <div class="fphones">
+        <a href="tel:+981154224577"><span>خط اصلی — درآمد و پرداخت</span><b dir="ltr">۰۱۱-۵۴۲۲۴۵۷۷</b></a>
+        <a href="tel:+981154232717"><span>خط دوم — مدارک پزشکی</span><b dir="ltr">۰۱۱-۵۴۲۳۲۷۱۷</b></a>
+        <a href="tel:+981154211367"><span>خط سوم — نام‌نویسی</span><b dir="ltr">۰۱۱-۵۴۲۱۱۳۶۷</b></a>
+        <a href="tel:+989111926288"><span>مدیریت (موبایل)</span><b dir="ltr">۰۹۱۱-۱۹۲۶۲۸۸</b></a>
+        <a href="tel:+989198710128"><span>توسعه‌دهنده — کاظم حشمتی پور</span><b dir="ltr">۰۹۱۹-۸۷۱۰۱۲۸</b></a>
+      </div>
     </div>
     <div>
       <h3>راهنماهای بیمه</h3>
@@ -530,7 +588,7 @@ img{max-width:100%;height:auto}
   <div class="wrap fbot">
     <p>© ۱۴۰۵ کارگزاری رسمی بیمهٔ تأمین اجتماعی تنکابن — کد ۱۹۳ · مدیریت: یدالله صمدی · تمامی حقوق محفوظ است.</p>
     <p>این صفحه اطلاع‌رسانی و آموزشی است و جایگزین پاسخ رسمی سازمان تأمین اجتماعی (<a href="https://www.tamin.ir/" target="_blank" rel="noopener noreferrer" style="color:#e8c65a">tamin.ir</a>) یا بخشنامه‌های رسمی نیست؛ مبلغ و شرایط قطعی هر پرونده با کارگزاری و سازمان است.</p>
-    <p class="sig">امضا: کاظم حشمتی پور — برنامه نویس — مرداد — 09198710128</p>
+    <p class="sig">امضا: کاظم حشمتی پور — برنامه نویس — مرداد — <span dir="ltr">۰۹۱۹-۸۷۱۰۱۲۸</span></p>
   </div>
 </footer>
 </body>

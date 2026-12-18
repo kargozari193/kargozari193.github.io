@@ -57,7 +57,51 @@
    "telephone": [
     "+981154224577",
     "+981154232717",
-    "+989111926288"
+    "+981154211367",
+    "+989111926288",
+    "+989198710128"
+   ],
+   "contactPoint": [
+    {
+     "@type": "ContactPoint",
+     "telephone": "+981154224577",
+     "contactType": "customer service",
+     "name": "خط اصلی — درآمد و پرداخت",
+     "areaServed": "IR",
+     "availableLanguage": "fa"
+    },
+    {
+     "@type": "ContactPoint",
+     "telephone": "+981154232717",
+     "contactType": "customer service",
+     "name": "خط دوم — مدارک پزشکی",
+     "areaServed": "IR",
+     "availableLanguage": "fa"
+    },
+    {
+     "@type": "ContactPoint",
+     "telephone": "+981154211367",
+     "contactType": "customer service",
+     "name": "خط سوم — نام‌نویسی",
+     "areaServed": "IR",
+     "availableLanguage": "fa"
+    },
+    {
+     "@type": "ContactPoint",
+     "telephone": "+989111926288",
+     "contactType": "management",
+     "name": "مدیریت — یدالله صمدی",
+     "areaServed": "IR",
+     "availableLanguage": "fa"
+    },
+    {
+     "@type": "ContactPoint",
+     "telephone": "+989198710128",
+     "contactType": "technical support",
+     "name": "توسعه‌دهنده: کاظم حشمتی پور",
+     "areaServed": "IR",
+     "availableLanguage": "fa"
+    }
    ],
    "address": {
     "@type": "PostalAddress",
@@ -380,8 +424,13 @@ img{max-width:100%;height:auto}
 .fbrand .fb-logo b{display:block;color:#fff;font-size:.98rem;font-weight:900;line-height:1.5}
 .fbrand .fb-logo small{display:block;color:#9fb2c8;font-size:.74rem}
 .fbrand p{font-size:.84rem;color:#b9c7d9;line-height:1.9}
-.fbrand .fphones{display:flex;flex-wrap:wrap;gap:.35rem .9rem;margin-top:.45rem;font-size:.84rem}
-.fbrand .fphones a{color:var(--gold2);font-weight:700;direction:ltr;unicode-bidi:embed}
+.fbrand .fphones{display:grid;gap:0;margin-top:.6rem;font-size:.84rem;border:1px solid rgba(255,255,255,.13);border-radius:13px;overflow:hidden;background:rgba(255,255,255,.035)}
+.fbrand .fphones a{display:flex;align-items:center;justify-content:space-between;gap:.15rem .75rem;flex-wrap:wrap;padding:.46rem .68rem;border-top:1px solid rgba(255,255,255,.09);color:var(--gold2);font-weight:700;min-width:0;transition:background .15s ease}
+.fbrand .fphones a:first-child{border-top:0}
+.fbrand .fphones a:hover{background:rgba(232,198,90,.08);text-decoration:none}
+.fbrand .fphones a span{color:#c9d5e4;font-weight:600;font-size:.78rem;line-height:1.65;min-width:0}
+.fbrand .fphones a b{font-weight:800;color:var(--gold2);direction:ltr;unicode-bidi:isolate;white-space:nowrap;font-size:.86rem;margin-inline-start:auto}
+.fbrand .fphones a:last-child{background:rgba(232,198,90,.07)}
 .ftr h3{color:#fff;font-size:.92rem;font-weight:900;margin-bottom:.55rem}
 .ftr nav{display:grid;gap:.3rem}
 .ftr nav a{color:#c9d5e4;font-size:.84rem;padding:.12rem 0}
@@ -389,6 +438,7 @@ img{max-width:100%;height:auto}
 .fbot{border-top:1px solid rgba(255,255,255,.12);margin-top:1.3rem;padding-top:.85rem;display:grid;gap:.25rem}
 .fbot p{font-size:.78rem;color:#93a5bc;line-height:1.9}
 .fbot .sig{color:#e8c65a;font-weight:700}
+.fbot .sig [dir="ltr"]{direction:ltr;unicode-bidi:isolate;white-space:nowrap}
 /* ---------- واکنش‌گرا ---------- */
 @media(max-width:960px){
   .hero-in{grid-template-columns:1fr;gap:1.1rem}
@@ -418,6 +468,8 @@ img{max-width:100%;height:auto}
   .hero-card{width:100%}
   .hero-card img{width:112px;height:112px}
   .brand img{width:32px;height:35px}
+  .fbrand .fphones a{padding:.44rem .58rem;gap:.1rem .5rem}
+  .fbrand .fphones a b{font-size:.82rem}
 }
 @media(prefers-reduced-motion:reduce){
   *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
@@ -457,7 +509,7 @@ img{max-width:100%;height:auto}
       <p class="lead">اگر بدون رابطهٔ کارگری کار می‌کنید، بیمهٔ مشاغل آزاد راهی است که خودتان بیمه‌شده شوید و سابقه بسازید. در این راهنما می‌بینید چه کسانی مشمول‌اند، سه سطح پوشش چه تفاوتی دارند، چه مدارکی لازم است و ثبت‌نام در کارگزاری ۱۹۳ تنکابن چطور انجام می‌شود. نوبت آنلاین — آزمایشی و رایگان — هم فعال است تا پرونده‌تان را در یک مراجعه جلو ببرید.</p>
       <div class="cta-row">
         <a class="btn btn-gold" href="https://www.kargozari193.workers.dev/?unit=2" target="_blank" rel="noopener">ثبت نوبت آنلاین (آزمایشی و رایگان)</a>
-        <a class="btn btn-ghost" href="tel:+981154224577">تماس: ۰۱۱-۵۴۲۲۴۵۷۷</a>
+        <a class="btn btn-ghost" href="tel:+981154224577">تماس: <span dir="ltr">۰۱۱-۵۴۲۲۴۵۷۷</span></a>
       </div>
       <p class="hero-note">نوبت آنلاین کارگزاری ۱۹۳ هم‌اکنون آزمایشی و رایگان است؛ اگر سامانه در شبکهٔ شما باز نشد، تلفنی یا حضوری هماهنگ کنید.</p>
     </div>
@@ -495,10 +547,10 @@ img{max-width:100%;height:auto}
 </section>
 <section class="wrap ctaband" aria-label="اقدام">
   <div class="cta-in">
-    <div><h2>سطح پوشش‌تان را انتخاب کنید و پرونده را بسازید</h2><p>برای مشاورهٔ رایگان و ثبت بیمهٔ مشاغل آزاد، نوبت آنلاین — آزمایشی و رایگان — بگیرید یا با کارگزاری ۱۹۳ تنکابن تماس بگیرید (۰۱۱-۵۴۲۲۴۵۷۷). اگر سامانه باز نشد، تلفنی یا حضوری هماهنگ کنید.</p></div>
+    <div><h2>سطح پوشش‌تان را انتخاب کنید و پرونده را بسازید</h2><p>برای مشاورهٔ رایگان و ثبت بیمهٔ مشاغل آزاد، نوبت آنلاین — آزمایشی و رایگان — بگیرید یا با کارگزاری ۱۹۳ تنکابن تماس بگیرید (<span dir="ltr">۰۱۱-۵۴۲۲۴۵۷۷</span>). اگر سامانه باز نشد، تلفنی یا حضوری هماهنگ کنید.</p></div>
     <div class="cta-actions">
       <a class="btn btn-gold" href="https://www.kargozari193.workers.dev/?unit=2" target="_blank" rel="noopener">نوبت آنلاین (آزمایشی و رایگان)</a>
-      <a class="btn btn-ghost" href="tel:+981154224577">تماس: ۰۱۱-۵۴۲۲۴۵۷۷</a>
+      <a class="btn btn-ghost" href="tel:+981154224577">تماس: <span dir="ltr">۰۱۱-۵۴۲۲۴۵۷۷</span></a>
     </div>
   </div>
 </section>
@@ -508,7 +560,13 @@ img{max-width:100%;height:auto}
     <div class="fbrand">
       <div class="fb-logo"><img src="/sso-white.png" alt="آرم رسمی سازمان تأمین اجتماعی" width="34" height="37"><div><b>کارگزاری رسمی بیمهٔ تأمین اجتماعی تنکابن</b><small>کد رسمی ۱۹۳ · مدیریت: یدالله صمدی</small></div></div>
       <p>تنکابن، میدان هفت تیر، خیابان فردوسی غربی، نبش کوچه گل شقایق<br>ساعات کاری: شنبه تا چهارشنبه ۷:۳۰–۱۴:۱۵ · پنجشنبه ۷:۳۰–۱۳:۱۵ · جمعه تعطیل</p>
-      <div class="fphones"><a href="tel:+981154224577">۰۱۱-۵۴۲۲۴۵۷۷</a><a href="tel:+981154232717">۰۱۱-۵۴۲۳۲۷۱۷</a><a href="tel:+989111926288">۰۹۱۱-۱۹۲۶۲۸۸</a></div>
+      <div class="fphones">
+        <a href="tel:+981154224577"><span>خط اصلی — درآمد و پرداخت</span><b dir="ltr">۰۱۱-۵۴۲۲۴۵۷۷</b></a>
+        <a href="tel:+981154232717"><span>خط دوم — مدارک پزشکی</span><b dir="ltr">۰۱۱-۵۴۲۳۲۷۱۷</b></a>
+        <a href="tel:+981154211367"><span>خط سوم — نام‌نویسی</span><b dir="ltr">۰۱۱-۵۴۲۱۱۳۶۷</b></a>
+        <a href="tel:+989111926288"><span>مدیریت (موبایل)</span><b dir="ltr">۰۹۱۱-۱۹۲۶۲۸۸</b></a>
+        <a href="tel:+989198710128"><span>توسعه‌دهنده — کاظم حشمتی پور</span><b dir="ltr">۰۹۱۹-۸۷۱۰۱۲۸</b></a>
+      </div>
     </div>
     <div>
       <h3>راهنماهای بیمه</h3>
@@ -530,7 +588,7 @@ img{max-width:100%;height:auto}
   <div class="wrap fbot">
     <p>© ۱۴۰۵ کارگزاری رسمی بیمهٔ تأمین اجتماعی تنکابن — کد ۱۹۳ · مدیریت: یدالله صمدی · تمامی حقوق محفوظ است.</p>
     <p>این صفحه اطلاع‌رسانی و آموزشی است و جایگزین پاسخ رسمی سازمان تأمین اجتماعی (<a href="https://www.tamin.ir/" target="_blank" rel="noopener noreferrer" style="color:#e8c65a">tamin.ir</a>) یا بخشنامه‌های رسمی نیست؛ مبلغ و شرایط قطعی هر پرونده با کارگزاری و سازمان است.</p>
-    <p class="sig">امضا: کاظم حشمتی پور — برنامه نویس — مرداد — 09198710128</p>
+    <p class="sig">امضا: کاظم حشمتی پور — برنامه نویس — مرداد — <span dir="ltr">۰۹۱۹-۸۷۱۰۱۲۸</span></p>
   </div>
 </footer>
 </body>
