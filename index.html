@@ -2139,7 +2139,6 @@ $("#yr").textContent=fa(py()).replace(/[٬,]/g,"");
     function req() { if (!raf) { raf = true; requestAnimationFrame(upd); } }
     window.addEventListener('scroll', req, { passive: true });
     window.addEventListener('resize', req, { passive: true });
-    upd();
   })();
 })();
 </script>
@@ -2273,28 +2272,35 @@ $("#yr").textContent=fa(py()).replace(/[٬,]/g,"");
   }
 
   /* ۳) دکمهٔ بازگشت به بالا — بدون خواندن layout در اسکرول (نوار پیشرفت را لایهٔ v4 اداره می‌کند) */
-  var topb = $("#v6top"), raf = false;
+  var topb = $("#v6top"), raf = false, rvTimer = 0;
+  function revealRest() {
+    /* شبکهٔ ایمنی ورود: فقط پس از توقف اسکرول؛ اول همهٔ rectها خوانده، سپس کلاس‌ها نوشته می‌شوند */
+    var rest = d.querySelectorAll(".rv:not(.in)");
+    if (!rest.length) return;
+    var vis = [];
+    for (var i = 0; i < rest.length; i++) {
+      if (rest[i].getBoundingClientRect().top < window.innerHeight * 0.92) vis.push(rest[i]);
+    }
+    for (var j = 0; j < vis.length; j++) vis[j].classList.add("in");
+  }
   function onScroll() {
-    if (raf) return;
-    raf = true;
-    window.requestAnimationFrame(function () {
-      raf = false;
-      var y = window.pageYOffset || d.documentElement.scrollTop || 0;
-      if (topb) topb.classList.toggle("v6-show", y > 560);
-      /* شبکهٔ ایمنی ورود: اول همهٔ rectها خوانده، سپس کلاس‌ها نوشته می‌شوند تا forced reflow پشت‌سرهم رخ ندهد */
-      var rest = d.querySelectorAll(".rv:not(.in)");
-      if (rest.length) {
-        var vis = [];
-        for (var i = 0; i < rest.length; i++) {
-          if (rest[i].getBoundingClientRect().top < window.innerHeight * 0.92) vis.push(rest[i]);
-        }
-        for (var j = 0; j < vis.length; j++) vis[j].classList.add("in");
-      }
-    });
+    if (!raf) {
+      raf = true;
+      window.requestAnimationFrame(function () {
+        raf = false;
+        var y = window.pageYOffset || d.documentElement.scrollTop || 0;
+        if (topb) topb.classList.toggle("v6-show", y > 560);
+      });
+    }
+    clearTimeout(rvTimer);
+    rvTimer = setTimeout(revealRest, 160);
   }
   window.addEventListener("scroll", onScroll, { passive: true });
   window.addEventListener("resize", onScroll, { passive: true });
-  onScroll();
+  (function () {
+    var y = window.pageYOffset || d.documentElement.scrollTop || 0;
+    if (topb) topb.classList.toggle("v6-show", y > 560);
+  })();
 
   /* ۴) ورود نرم کارت‌های تازهٔ v6 هنگام رسیدن به دید (بدون تغییر محتوای بخش‌های v5) */
   if (!reduce && "IntersectionObserver" in window) {
