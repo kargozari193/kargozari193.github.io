@@ -1,4 +1,7 @@
+# robots.txt — کارگزاری رسمی بیمه تأمین اجتماعی تنکابن — کد ۱۹۳
 User-agent: *
 Allow: /
+Disallow: /404.html
 
 Sitemap: https://kargozari193.github.io/sitemap.xml
+Sitemap: https://kargozari193.github.io/sitemap-simple.xml
