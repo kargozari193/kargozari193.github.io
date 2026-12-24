@@ -1513,6 +1513,11 @@ html[data-t=d] .v6-kwbig{background-image:linear-gradient(100deg,#8CCBF2,#A9D8FA
   .v6-top,.v6-card,.v6-seo .v6-lead{transition:none}
   .v6-card.v6-pre,.v6-seo .v6-lead.v6-pre{opacity:1;transform:none}
 }
+
+/* ۹) بهینه‌سازی رندر موبایل: بخش‌های پایین صفحه تا نزدیک شدن به دید layout نمی‌شوند */
+@media (max-width: 820px) {
+  main > section:nth-of-type(n+2), footer.ft { content-visibility: auto; contain-intrinsic-size: auto 900px; }
+}
 </style>
 
 </head>
@@ -2297,10 +2302,6 @@ $("#yr").textContent=fa(py()).replace(/[٬,]/g,"");
   }
   window.addEventListener("scroll", onScroll, { passive: true });
   window.addEventListener("resize", onScroll, { passive: true });
-  (function () {
-    var y = window.pageYOffset || d.documentElement.scrollTop || 0;
-    if (topb) topb.classList.toggle("v6-show", y > 560);
-  })();
 
   /* ۴) ورود نرم کارت‌های تازهٔ v6 هنگام رسیدن به دید (بدون تغییر محتوای بخش‌های v5) */
   if (!reduce && "IntersectionObserver" in window) {
